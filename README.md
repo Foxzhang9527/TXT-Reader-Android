@@ -6,7 +6,7 @@ A lightweight offline TXT novel reader for Android, packaged as a single APK (no
 
 - **Local TXT import** – pick one or more `.txt` files from the phone; chapters are auto-detected from `第N章` headings (or split into fixed-size blocks when no headings exist).
 - **Built-in books** – full-text Chinese web novels can be bundled into the APK as `app/assets/seed-*.txt` (not stored in this repository because of size).
-- **Reader** – 5 page-turn animations (simulation / cover / slide / vertical scroll / none), reading settings (font size, 8 fonts, 14 background themes, page-turn mode, line height), brightness dimmer, eye-care tint, auto-read, catalog drawer, history, progress saved automatically (exact chapter + scroll position restored in every page-turn mode, including vertical scroll).
+- **Reader** – 5 page-turn animations (simulation / cover / slide / vertical scroll / none), reading settings (font size, 8 fonts, 14 background themes, page-turn mode, line height), brightness dimmer, eye-care tint, auto-read, a one-tap **听书** (Listen) button in the reader bottom bar in place of the old night-mode shortcut, catalog drawer, history, progress saved automatically (exact chapter + scroll position restored in every page-turn mode, including vertical scroll).
 - **Shelf** – long-press a cover to delete one book, or tap **多选** (multi-select) to pick several books and delete them in one go.
 - **Online search** – built-in free source (bxwx9.org) plus Legado/阅读-style JSON book-source import (HTML/CSS rules only; JS and JSON rule sources are not supported). Whole books can be downloaded straight into the shelf.
 - **Listen mode (built-in offline voice)** – reads chapters aloud sentence by sentence with a female Chinese voice bundled inside the APK (sherpa-onnx runtime + vits-icefall-zh-aishell3 model, no network and no system TTS engine required). Pitch / speed / volume are adjusted per sentence from the text (dialogue, anger, sadness, excitement, …) to give an emotional "big-sister" tone. A system-TTS engine can be selected in Settings as a fallback. Tapping *开启听书* from the home Settings tab automatically opens the most recently read book (or the first book on the shelf) and continues from the last reading position. Eight built-in female voices (御姐音 / 温柔音 / 知性音 / 清甜音 / 冷艳音 / 元气音 / 少女音 / 软萌音, different speakers of the same bundled model) can be picked in Settings and take effect immediately.
@@ -32,7 +32,7 @@ Requirements: JDK 17, Android SDK (build-tools + a platform jar).
 
 ```bash
 python3 tools/decode_assets.py      # once, restores icons + signing keystore
-APK_NAME=TXTReader-v1.16.apk bash app/build.sh
+APK_NAME=TXTReader-v1.17.apk bash app/build.sh
 ```
 
 The build also needs the bundled offline TTS files (not stored in git) under `app/vendor/`:
