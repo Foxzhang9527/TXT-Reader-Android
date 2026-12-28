@@ -1,14 +1,16 @@
 #!/usr/bin/env python3
-"""Restore binary project files from their base64 copies.
+"""Restore binary/text project files from their repository-safe copies.
 
 - app/b64/**.b64 (+ optional .b64.partN chunks) -> app/** (launcher icon, signing key)
 - app/assets/index-v2.gz.b64.part*                -> app/assets/index.html (gzip + base64)
   (falls back to the older app/assets/index.html.gz.b64.part* chunks if the v2 ones are absent)
+- app/assets/page-patch-v3.gz.b64.part*           -> JSON [[old,new],...] rules applied to index.html
+- app/b64src/**.gz.b64.partNN                     -> app/src/** (Java sources, gzip + base64)
 
 If a "<name>.b64.fix" file sits next to a .b64 file, its "index=char" lines
 patch the base64 text before decoding (repairs copy typos from manual edits).
 """
-import base64, gzip, pathlib
+import base64, gzip, json, pathlib, sys
 
 root = pathlib.Path(__file__).resolve().parent.parent
 app = root / "app"
@@ -45,3 +47,27 @@ if parts:
     out = app / "assets" / "index.html"
     out.write_bytes(gzip.decompress(base64.b64decode(blob)))
     print("restored", out.relative_to(root), f"({out.stat().st_size} bytes)")
+
+    patch = sorted(app.glob("assets/page-patch-v3.gz.b64.part*"))
+    if patch:
+        raw = gzip.decompress(base64.b64decode("".join(p.read_text().strip() for p in patch)))
+        rules = json.loads(raw.decode("utf-8"))
+        text = out.read_text(encoding="utf-8")
+        for i, rule in enumerate(rules):
+            old, new = rule[0], rule[1]
+            if text.count(old) != 1:
+                print(f"PAGE PATCH FAILED at rule {i}")
+                sys.exit(1)
+            text = text.replace(old, new, 1)
+        out.write_bytes(text.encode("utf-8"))
+        print("patched", out.relative_to(root), f"({out.stat().st_size} bytes, {len(rules)} rules)")
+
+jroot = app / "b64src"
+for first in sorted(jroot.rglob("*.part00")):
+    base = first.name[:-len(".part00")]          # e.g. MainActivity.java.gz.b64
+    rel = first.relative_to(jroot).parent
+    blob = "".join(p.read_text().strip() for p in sorted(first.parent.glob(base + ".part*")))
+    dest = app / "src" / rel / base[:-len(".gz.b64")]
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    dest.write_bytes(gzip.decompress(base64.b64decode(blob)))
+    print("restored", dest.relative_to(root), f"({dest.stat().st_size} bytes)")
