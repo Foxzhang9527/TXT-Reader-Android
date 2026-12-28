@@ -124,14 +124,29 @@ public class MainActivity extends Activity {
                     fileCallback = null;
                 }
                 fileCallback = callback;
-                Intent i = new Intent(Intent.ACTION_OPEN_DOCUMENT);
-                i.addCategory(Intent.CATEGORY_OPENABLE);
-                i.setType("*/*");
-                if (params.getMode() == FileChooserParams.MODE_OPEN_MULTIPLE) {
-                    i.putExtra(Intent.EXTRA_ALLOW_MULTIPLE, true);
+                boolean wantImage = false;
+                String[] accept = params.getAcceptTypes();
+                if (accept != null) {
+                    for (String a : accept) {
+                        if (a != null && a.toLowerCase().contains("image")) { wantImage = true; break; }
+                    }
+                }
+                boolean multiple = params.getMode() == FileChooserParams.MODE_OPEN_MULTIPLE;
+                Intent i;
+                if (wantImage) {
+                    // 相册 / 系统图片选择器（GET_CONTENT 才会出现「图库、相册」入口，可多选）
+                    i = new Intent(Intent.ACTION_GET_CONTENT);
+                    i.addCategory(Intent.CATEGORY_OPENABLE);
+                    i.setType("image/*");
+                    if (multiple) i.putExtra(Intent.EXTRA_ALLOW_MULTIPLE, true);
+                } else {
+                    i = new Intent(Intent.ACTION_OPEN_DOCUMENT);
+                    i.addCategory(Intent.CATEGORY_OPENABLE);
+                    i.setType("*/*");
+                    if (multiple) i.putExtra(Intent.EXTRA_ALLOW_MULTIPLE, true);
                 }
                 try {
-                    startActivityForResult(Intent.createChooser(i, "选择 TXT 小说"), REQ_FILE);
+                    startActivityForResult(Intent.createChooser(i, wantImage ? "选择封面图片" : "选择 TXT 小说"), REQ_FILE);
                 } catch (Exception e) {
                     fileCallback = null;
                     callback.onReceiveValue(null);
