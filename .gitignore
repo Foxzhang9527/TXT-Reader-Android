@@ -5,3 +5,4 @@ app/assets/index.html
 app/res/mipmap-*/
 app/bookpage.keystore
 __pycache__/
+app/vendor/

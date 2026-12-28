@@ -25,6 +25,28 @@ jobs:
           distribution: temurin
           java-version: "17"
 
+      - name: Fetch bundled TTS engine and voice model
+        shell: bash
+        run: |
+          set -euo pipefail
+          V=app/vendor
+          mkdir -p "$V/jni/arm64-v8a" "$V/assets/tts" /tmp/neo
+          curl -fsSL --retry 3 -o /tmp/neo/sherpa.aar \
+            https://github.com/k2-fsa/sherpa-onnx/releases/download/v2.0.4/sherpa-onnx-2.0.4.aar
+          curl -fsSL --retry 3 -o /tmp/neo/kotlin-stdlib.jar \
+            https://repo1.maven.org/maven2/org/jetbrains/kotlin/kotlin-stdlib/1.9.24/kotlin-stdlib-1.9.24.jar
+          curl -fsSL --retry 3 -o /tmp/neo/model.tar.bz2 \
+            https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-icefall-zh-aishell3.tar.bz2
+          unzip -q -o /tmp/neo/sherpa.aar classes.jar 'jni/arm64-v8a/libonnxruntime.so' 'jni/arm64-v8a/libsherpa-onnx-jni.so' -d /tmp/neo/aar
+          cp /tmp/neo/aar/classes.jar "$V/sherpa-classes.jar"
+          cp /tmp/neo/kotlin-stdlib.jar "$V/kotlin-stdlib.jar"
+          cp /tmp/neo/aar/jni/arm64-v8a/libonnxruntime.so /tmp/neo/aar/jni/arm64-v8a/libsherpa-onnx-jni.so "$V/jni/arm64-v8a/"
+          tar -xjf /tmp/neo/model.tar.bz2 -C /tmp/neo
+          cp /tmp/neo/vits-icefall-zh-aishell3/model.onnx /tmp/neo/vits-icefall-zh-aishell3/lexicon.txt \
+             /tmp/neo/vits-icefall-zh-aishell3/tokens.txt /tmp/neo/vits-icefall-zh-aishell3/phone.fst \
+             /tmp/neo/vits-icefall-zh-aishell3/date.fst /tmp/neo/vits-icefall-zh-aishell3/number.fst "$V/assets/tts/"
+          ls -la "$V" "$V/jni/arm64-v8a" "$V/assets/tts"
+
       - name: Build APK
         shell: bash
         run: |

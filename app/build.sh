@@ -37,6 +37,22 @@ VC="$(sed -n 's/.*android:versionCode="\([0-9]*\)".*/\1/p' "$HERE/AndroidManifes
 OUT="$HERE/build"
 NAME="${APK_NAME:-TXT阅读器-v$VER.apk}"
 
+# --- bundled offline TTS (sherpa-onnx engine + Chinese voice model) ---
+VENDOR="$HERE/vendor"
+SHERPA_JAR="$VENDOR/sherpa-classes.jar"
+KOTLIN_JAR="$VENDOR/kotlin-stdlib.jar"
+NEO_LIBS=("$VENDOR/jni/arm64-v8a/libonnxruntime.so" "$VENDOR/jni/arm64-v8a/libsherpa-onnx-jni.so")
+NEO_ASSETS="$VENDOR/assets/tts"
+for f in "$SHERPA_JAR" "$KOTLIN_JAR" "${NEO_LIBS[@]}" \
+         "$NEO_ASSETS/model.onnx" "$NEO_ASSETS/lexicon.txt" "$NEO_ASSETS/tokens.txt" \
+         "$NEO_ASSETS/phone.fst" "$NEO_ASSETS/date.fst" "$NEO_ASSETS/number.fst"; do
+  if [ ! -f "$f" ]; then
+    echo "missing bundled TTS file: $f" >&2
+    echo "(see .github/workflows/release.yml 'Fetch on-device TTS' step for how they are prepared)" >&2
+    exit 1
+  fi
+done
+
 rm -rf "$OUT"
 mkdir -p "$OUT"/{gen,cls,dex}
 
@@ -61,16 +77,24 @@ ls "$HERE/assets/"seed-*.txt 2>/dev/null || echo "(no bundled seed books in this
 # 3. compile Java
 find "$HERE/src" "$OUT/gen" -name '*.java' > "$OUT/sources.txt"
 javac -encoding UTF-8 -source 8 -target 8 -nowarn \
-  -bootclasspath "$ANDROID_JAR" -classpath "$ANDROID_JAR" \
+  -bootclasspath "$ANDROID_JAR" -classpath "$ANDROID_JAR:$SHERPA_JAR:$KOTLIN_JAR" \
   -d "$OUT/cls" @"$OUT/sources.txt"
 
 # 4. dex
 find "$OUT/cls" -name '*.class' > "$OUT/classes.txt"
 "$BT/d8" --release --min-api 24 --lib "$ANDROID_JAR" \
-  --output "$OUT/dex" @"$OUT/classes.txt"
+  --output "$OUT/dex" @"$OUT/classes.txt" "$SHERPA_JAR" "$KOTLIN_JAR"
 
 # 5. add classes.dex to the APK
 ( cd "$OUT/dex" && zip -q -j "$OUT/unsigned.apk" classes.dex )
+
+# 5b. bundled offline TTS: native libs + voice model, stored (not compressed) so the
+#     engine can read assets with AAsset_getBuffer and load .so in place
+STAGE="$OUT/apkstage"
+mkdir -p "$STAGE/lib/arm64-v8a" "$STAGE/assets/tts"
+cp "${NEO_LIBS[@]}" "$STAGE/lib/arm64-v8a/"
+cp "$NEO_ASSETS"/* "$STAGE/assets/tts/"
+( cd "$STAGE" && zip -0 -q -r "$OUT/unsigned.apk" lib assets )
 
 # 6. align
 "$BT/zipalign" -p -f 4 "$OUT/unsigned.apk" "$OUT/aligned.apk"

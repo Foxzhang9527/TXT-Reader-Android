@@ -9,6 +9,7 @@ A lightweight offline TXT novel reader for Android, packaged as a single APK (no
 - **Reader** – 5 page-turn animations (simulation / cover / slide / vertical scroll / none), 6 themes, brightness dimmer, eye-care tint, font size + font family (serif / sans / kai), line-height, auto-read, catalog drawer, progress saved automatically.
 - **Shelf** – long-press a cover to delete one book, or tap **多选** (multi-select) to pick several books and delete them in one go.
 - **Online search** – built-in free source (bxwx9.org) plus Legado/阅读-style JSON book-source import (HTML/CSS rules only; JS and JSON rule sources are not supported). Whole books can be downloaded straight into the shelf.
+- **Listen mode (built-in offline voice)** – reads chapters aloud sentence by sentence with a female Chinese voice bundled inside the APK (sherpa-onnx runtime + vits-icefall-zh-aishell3 model, no network and no system TTS engine required). Pitch / speed / volume are adjusted per sentence from the text (dialogue, anger, sadness, excitement, …) to give an emotional "big-sister" tone. A system-TTS engine can be selected in Settings as a fallback.
 - **In-app update** – on startup (and via the *检查更新* link on the shelf) the app queries the latest GitHub Release of this repository and offers to download a newer APK through the system download manager.
 
 ## Project layout
@@ -31,8 +32,21 @@ Requirements: JDK 17, Android SDK (build-tools + a platform jar).
 
 ```bash
 python3 tools/decode_assets.py      # once, restores icons + signing keystore
-APK_NAME=TXTReader-v1.8.apk bash app/build.sh
+APK_NAME=TXTReader-v1.14.apk bash app/build.sh
 ```
+
+The build also needs the bundled offline TTS files (not stored in git) under `app/vendor/`:
+
+```
+app/vendor/sherpa-classes.jar                 classes.jar from sherpa-onnx-2.0.4.aar
+app/vendor/kotlin-stdlib.jar                  kotlin-stdlib-1.9.24.jar
+app/vendor/jni/arm64-v8a/libonnxruntime.so    from the same AAR (arm64-v8a)
+app/vendor/jni/arm64-v8a/libsherpa-onnx-jni.so
+app/vendor/assets/tts/{model.onnx,lexicon.txt,tokens.txt,phone.fst,date.fst,number.fst}
+                                              from vits-icefall-zh-aishell3.tar.bz2
+```
+
+The `Fetch bundled TTS engine and voice model` step of the workflow downloads and unpacks them automatically (public GitHub / Maven URLs).
 
 Optionally place `seed-*.txt` files under `app/assets/` (plus matching entries in `SEEDS` inside `index.html`) to bundle books into the APK.
 
@@ -47,5 +61,6 @@ To ship a new version: bump `android:versionCode` and `android:versionName` in `
 ## Notes
 
 - Release APKs built by CI do not contain the bundled novels, to keep the repository small; existing installs keep their books across updates.
+- Release APKs ship the offline TTS engine and voice model (about 60 MB extra, arm64-v8a devices only).
 - The built-in online source and imported book sources scrape third-party free websites. They are meant for personal reading only; sites may change or go offline at any time.
 - `app/bookpage.keystore` (restored from `app/b64/`) is a personal signing key with a documented password; it is published only so that automatic update builds keep the same signature.
