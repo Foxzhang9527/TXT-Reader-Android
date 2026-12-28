@@ -7,6 +7,7 @@
 - app/assets/page-patch-v3.gz.b64.part*           -> JSON [[old,new],...] rules applied to index.html
 - app/assets/page-patch-v4.gz.b64.part*           -> more rules applied on top of v3 (if present)
 - app/assets/page-patch-v5.gz.b64.part*           -> more rules applied on top of v4 (if present)
+- app/assets/page-patch-v6.gz.b64.part*           -> more rules applied on top of v5 (if present)
 - app/b64src/**.gz.b64.partNN                     -> app/src/** (Java sources, gzip + base64)
 
 If a "<name>.b64.fix" file sits next to a .b64 file, its "index=char" lines
@@ -50,7 +51,7 @@ if parts:
     out.write_bytes(gzip.decompress(base64.b64decode(blob)))
     print("restored", out.relative_to(root), f"({out.stat().st_size} bytes)")
 
-    for pname in ("page-patch-v3.gz.b64.part*", "page-patch-v4.gz.b64.part*", "page-patch-v5.gz.b64.part*"):
+    for pname in ("page-patch-v3.gz.b64.part*", "page-patch-v4.gz.b64.part*", "page-patch-v5.gz.b64.part*", "page-patch-v6.gz.b64.part*"):
         patch = sorted(app.glob("assets/" + pname))
         if not patch:
             continue
