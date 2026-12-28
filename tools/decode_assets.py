@@ -5,6 +5,7 @@
 - app/assets/index-v2.gz.b64.part*                -> app/assets/index.html (gzip + base64)
   (falls back to the older app/assets/index.html.gz.b64.part* chunks if the v2 ones are absent)
 - app/assets/page-patch-v3.gz.b64.part*           -> JSON [[old,new],...] rules applied to index.html
+- app/assets/page-patch-v4.gz.b64.part*           -> more rules applied on top of v3 (if present)
 - app/b64src/**.gz.b64.partNN                     -> app/src/** (Java sources, gzip + base64)
 
 If a "<name>.b64.fix" file sits next to a .b64 file, its "index=char" lines
@@ -48,19 +49,21 @@ if parts:
     out.write_bytes(gzip.decompress(base64.b64decode(blob)))
     print("restored", out.relative_to(root), f"({out.stat().st_size} bytes)")
 
-    patch = sorted(app.glob("assets/page-patch-v3.gz.b64.part*"))
-    if patch:
+    for pname in ("page-patch-v3.gz.b64.part*", "page-patch-v4.gz.b64.part*"):
+        patch = sorted(app.glob("assets/" + pname))
+        if not patch:
+            continue
         raw = gzip.decompress(base64.b64decode("".join(p.read_text().strip() for p in patch)))
         rules = json.loads(raw.decode("utf-8"))
         text = out.read_text(encoding="utf-8")
         for i, rule in enumerate(rules):
             old, new = rule[0], rule[1]
             if text.count(old) != 1:
-                print(f"PAGE PATCH FAILED at rule {i}")
+                print(f"PAGE PATCH FAILED at {pname} rule {i}")
                 sys.exit(1)
             text = text.replace(old, new, 1)
         out.write_bytes(text.encode("utf-8"))
-        print("patched", out.relative_to(root), f"({out.stat().st_size} bytes, {len(rules)} rules)")
+        print("patched", out.relative_to(root), pname, f"({out.stat().st_size} bytes, {len(rules)} rules)")
 
 jroot = app / "b64src"
 for first in sorted(jroot.rglob("*.part00")):
