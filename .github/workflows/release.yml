@@ -23,17 +23,44 @@ jobs:
           distribution: temurin
           java-version: "17"
 
+      - name: Show toolchain
+        shell: bash
+        run: |
+          set -uo pipefail
+          SDK="${ANDROID_SDK_ROOT:-${ANDROID_HOME:-}}"
+          echo "::notice::SDK=$SDK"
+          echo "::notice::build-tools: $(ls "$SDK/build-tools" 2>/dev/null | tr '\n' ' ')"
+          echo "::notice::platforms: $(ls "$SDK/platforms" 2>/dev/null | tr '\n' ' ')"
+          java -version 2>&1 | head -3
+
       - name: Restore sources (index.html, icon, signing key)
-        run: python3 tools/decode_assets.py
+        shell: bash
+        run: |
+          set -uo pipefail
+          python3 tools/decode_assets.py 2>&1 | tee decode.log
+          rc=${PIPESTATUS[0]}
+          if [ "$rc" -ne 0 ]; then
+            tail -n 6 decode.log | while IFS= read -r l; do echo "::error::$l"; done
+            exit "$rc"
+          fi
 
       - name: Build APK
+        shell: bash
         run: |
-          set -euo pipefail
+          set -uo pipefail
           VER=$(sed -n 's/.*android:versionName="\([^"]*\)".*/\1/p' app/AndroidManifest.xml | head -1)
           VC=$(sed -n 's/.*android:versionCode="\([0-9]*\)".*/\1/p' app/AndroidManifest.xml | head -1)
           echo "VER=$VER" >> "$GITHUB_ENV"
           echo "VC=$VC" >> "$GITHUB_ENV"
-          APK_NAME="TXTReader-v${VER}.apk" bash app/build.sh
+          APK_NAME="TXTReader-v${VER}.apk" bash -x app/build.sh > build.log 2>&1
+          rc=$?
+          echo "build exit code: $rc"
+          tail -n 30 build.log
+          if [ "$rc" -ne 0 ]; then
+            tail -n 10 build.log | while IFS= read -r l; do echo "::error::build: $l"; done
+            exit "$rc"
+          fi
+          ls -la "TXTReader-v${VER}.apk"
 
       - name: Upload build artifact
         uses: actions/upload-artifact@v4
@@ -42,6 +69,7 @@ jobs:
           path: TXTReader-v${{ env.VER }}.apk
 
       - name: Publish GitHub Release
+        shell: bash
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
