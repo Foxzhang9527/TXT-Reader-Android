@@ -1,0 +1,7 @@
+app/build/
+*.apk
+app/assets/seed-*.txt
+app/assets/index.html
+app/res/mipmap-*/
+app/bookpage.keystore
+__pycache__/
