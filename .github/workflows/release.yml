@@ -12,6 +12,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -83,9 +87,13 @@ jobs:
           TAG="v${{ env.VER }}"
           APK="TXTReader-v${{ env.VER }}.apk"
           printf 'Version code %s.\n\nBuilt automatically from commit %s.\n' "${{ env.VC }}" "${GITHUB_SHA}" > notes.md
-          if gh release view "$TAG" >/dev/null 2>&1; then
-            gh release upload "$TAG" "$APK" --clobber
-            gh release edit "$TAG" --title "TXT Reader v${{ env.VER }}" --notes-file notes.md
-          else
-            gh release create "$TAG" "$APK" --title "TXT Reader v${{ env.VER }}" --notes-file notes.md
+          if ! gh release view "$TAG" >/dev/null 2>&1; then
+            gh release create "$TAG" --title "TXT Reader v${{ env.VER }}" --notes-file notes.md
           fi
+          ok=0
+          for i in 1 2 3; do
+            if gh release upload "$TAG" "$APK" --clobber; then ok=1; break; fi
+            sleep 15
+          done
+          if [ "$ok" -ne 1 ]; then echo "release asset upload failed"; exit 1; fi
+          gh release edit "$TAG" --title "TXT Reader v${{ env.VER }}" --notes-file notes.md
