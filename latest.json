@@ -1,7 +1,7 @@
 {
-  "version": "1.25",
-  "apk_url": "https://aka.doubaocdn.com/s/sEVHXKzOAU",
-  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.25/TXTReader-v1.25.apk",
-  "sha256": "0540541795ab398c7fa4201c166493f322434c5f158748efc359b5445f351143",
-  "notes": "普通话标准语音：升级为 Kokoro v1.0 全精度中文模型，内置晓晓/晓贝/晓妮/晓伊 4 个标准普通话女声（默认晓晓），移除带口音的众包音色。覆盖安装可保留书架与阅读进度。"
+  "version": "1.26",
+  "apk_url": "https://aka.doubaocdn.com/s/CDWyVljdF1",
+  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.26/TXTReader-v1.26.apk",
+  "sha256": "f5208802a408a9e6abdb22912f575ea94d13d1b93e3a3b444fce791bf0d53bc6",
+  "notes": "修复免代理更新：更新检查改为同时并发请求多个国内可达镜像（jsDelivr 国内镜像/代理，raw 兜底），每个镜像 6 秒超时，自动选用版本最新的清单；发现新版本后仍从国内 CDN 直链下载安装。"
 }
