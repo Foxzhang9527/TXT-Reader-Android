@@ -1,7 +1,7 @@
 {
-  "version": "1.32",
-  "apk_url": "https://aka.doubaocdn.com/s/VDwFoPQ1ZI",
-  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.32/TXTReader-v1.32.apk",
-  "sha256": "09b422eff88590a02133b634383fae16b11ad06b2e4d3c9ec7176f1f1b48bd22",
-  "notes": "内置 mihomo 代理内核：设置页粘贴 Clash 订阅链接即可一键启动/停止，节点按订阅实时获取，不写死在安装包内；在线找书/追更自动走内置代理；新增启动失败提示与书源连通性测试。"
+  "version": "1.33",
+  "apk_url": "https://aka.doubaocdn.com/s/DJqLiKzxbt",
+  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.33/TXTReader-v1.33.apk",
+  "sha256": "ed9db64ec637c7c8238b08799cfa4596c19d869511afdcc12f8ef56da728ecd6",
+  "notes": "修复内置代理订阅获取（使用 Clash UA，避免订阅被 Cloudflare 拦截）并预置订阅自动启动；修复内置书因初始化顺序异常不显示、书丢失后不自动恢复的问题；启动后自动检测速读谷连通性。"
 }
