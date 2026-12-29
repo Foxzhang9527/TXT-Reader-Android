@@ -36,13 +36,13 @@ jobs:
           curl -fsSL --retry 3 -o /tmp/neo/kotlin-stdlib.jar \
             https://repo1.maven.org/maven2/org/jetbrains/kotlin/kotlin-stdlib/1.9.24/kotlin-stdlib-1.9.24.jar
           curl -fsSL --retry 3 -o /tmp/neo/model.tar.bz2 \
-            https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/kokoro-multi-lang-v1_1.tar.bz2
+            https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/kokoro-multi-lang-v1_0.tar.bz2
           unzip -q -o /tmp/neo/sherpa.aar classes.jar 'jni/arm64-v8a/libonnxruntime.so' 'jni/arm64-v8a/libsherpa-onnx-jni.so' -d /tmp/neo/aar
           cp /tmp/neo/aar/classes.jar "$V/sherpa-classes.jar"
           cp /tmp/neo/kotlin-stdlib.jar "$V/kotlin-stdlib.jar"
           cp /tmp/neo/aar/jni/arm64-v8a/libonnxruntime.so /tmp/neo/aar/jni/arm64-v8a/libsherpa-onnx-jni.so "$V/jni/arm64-v8a/"
           tar -xjf /tmp/neo/model.tar.bz2 -C /tmp/neo
-          K=/tmp/neo/kokoro-multi-lang-v1_1
+          K=/tmp/neo/kokoro-multi-lang-v1_0
           cp "$K/model.onnx" "$K/voices.bin" "$K/tokens.txt" \
              "$K/lexicon-us-en.txt" "$K/lexicon-zh.txt" \
              "$K/phone-zh.fst" "$K/date-zh.fst" "$K/number-zh.fst" "$V/assets/tts/"
