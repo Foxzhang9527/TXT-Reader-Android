@@ -1,7 +1,7 @@
 {
-  "version": "1.30",
-  "apk_url": "https://aka.doubaocdn.com/s/gIIgtQwkvr",
-  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.30/TXTReader-v1.30.apk",
-  "sha256": "d3bcc95bf144c4a66b7813fa851f4c5fc9846f93d63bd72e02f8d94a3225235c",
-  "notes": "在线找书支持连载追更：记住原书源，书架新增「追更」按钮，启动/切回 App 时自动检查并下载新增章节，保留阅读进度。另优化章节标题去重。"
+  "version": "1.31",
+  "apk_url": "https://aka.doubaocdn.com/s/FmgleQZLRQ",
+  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.31/TXTReader-v1.31.apk",
+  "sha256": "3da5467365146f6d86f26f41c8a500389da31ae0d65caf798092d18d73ca6209",
+  "notes": "书源升级：内置速读谷书源（搜索/目录/正文更快），在线找书多源并发搜索、边搜边显示；下载并发提升到 8 线程；设置新增可选的 HTTP/SOCKS5 书源代理，并支持测试连接；章节标题去重优化。"
 }
