@@ -78,10 +78,10 @@ if parts:
 
 jroot = app / "b64src"
 for first in sorted(jroot.rglob("*.part00")):
-    base = first.name[:-".part00"]          # e.g. MainActivity.java.gz.b64
+    base = first.name[:-len(".part00")]          # e.g. MainActivity.java.gz.b64
     rel = first.relative_to(jroot).parent
     blob = "".join(p.read_text().strip() for p in sorted(first.parent.glob(base + ".part*")))
-    dest = app / "src" / rel / base[:-".gz.b64"]
+    dest = app / "src" / rel / base[:-len(".gz.b64")]
     dest.parent.mkdir(parents=True, exist_ok=True)
     dest.write_bytes(gzip.decompress(base64.b64decode(blob)))
     print("restored", dest.relative_to(root), f"({dest.stat().st_size} bytes)")
