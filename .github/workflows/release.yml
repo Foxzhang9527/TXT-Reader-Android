@@ -51,6 +51,10 @@ jobs:
              "$K/lexicon-us-en.txt" "$K/lexicon-zh.txt" \
              "$K/phone-zh.fst" "$K/date-zh.fst" "$K/number-zh.fst" "$V/assets/tts/"
           cp -r "$K/espeak-ng-data" "$K/dict" "$V/assets/tts/"
+          curl -fsSL --retry 3 -o /tmp/neo/mihomo.gz \
+            https://github.com/MetaCubeX/mihomo/releases/download/v1.19.36/mihomo-android-arm64-v8-v1.19.36.gz
+          gunzip -c /tmp/neo/mihomo.gz > "$V/jni/arm64-v8a/libmihomo.so"
+          chmod +x "$V/jni/arm64-v8a/libmihomo.so"
           ls -la "$V" "$V/jni/arm64-v8a" "$V/assets/tts"
 
       - name: Build APK

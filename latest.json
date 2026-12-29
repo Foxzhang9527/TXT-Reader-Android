@@ -1,7 +1,7 @@
 {
-  "version": "1.31",
-  "apk_url": "https://aka.doubaocdn.com/s/FmgleQZLRQ",
-  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.31/TXTReader-v1.31.apk",
-  "sha256": "3da5467365146f6d86f26f41c8a500389da31ae0d65caf798092d18d73ca6209",
-  "notes": "书源升级：内置速读谷书源（搜索/目录/正文更快），在线找书多源并发搜索、边搜边显示；下载并发提升到 8 线程；设置新增可选的 HTTP/SOCKS5 书源代理，并支持测试连接；章节标题去重优化。"
+  "version": "1.32",
+  "apk_url": "https://aka.doubaocdn.com/s/VDwFoPQ1ZI",
+  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.32/TXTReader-v1.32.apk",
+  "sha256": "09b422eff88590a02133b634383fae16b11ad06b2e4d3c9ec7176f1f1b48bd22",
+  "notes": "内置 mihomo 代理内核：设置页粘贴 Clash 订阅链接即可一键启动/停止，节点按订阅实时获取，不写死在安装包内；在线找书/追更自动走内置代理；新增启动失败提示与书源连通性测试。"
 }

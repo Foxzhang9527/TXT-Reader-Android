@@ -42,8 +42,9 @@ VENDOR="$HERE/vendor"
 SHERPA_JAR="$VENDOR/sherpa-classes.jar"
 KOTLIN_JAR="$VENDOR/kotlin-stdlib.jar"
 NEO_LIBS=("$VENDOR/jni/arm64-v8a/libonnxruntime.so" "$VENDOR/jni/arm64-v8a/libsherpa-onnx-jni.so")
+PROXY_BIN="$VENDOR/jni/arm64-v8a/libmihomo.so"
 NEO_ASSETS="$VENDOR/assets/tts"
-for f in "$SHERPA_JAR" "$KOTLIN_JAR" "${NEO_LIBS[@]}" \
+for f in "$SHERPA_JAR" "$KOTLIN_JAR" "${NEO_LIBS[@]}" "$PROXY_BIN" \
          "$NEO_ASSETS/model.onnx" "$NEO_ASSETS/voices.bin" "$NEO_ASSETS/tokens.txt" \
          "$NEO_ASSETS/lexicon-us-en.txt" "$NEO_ASSETS/lexicon-zh.txt" \
          "$NEO_ASSETS/phone-zh.fst" "$NEO_ASSETS/date-zh.fst" "$NEO_ASSETS/number-zh.fst" \
@@ -94,7 +95,7 @@ find "$OUT/cls" -name '*.class' > "$OUT/classes.txt"
 #     engine can read assets with AAsset_getBuffer and load .so in place
 STAGE="$OUT/apkstage"
 mkdir -p "$STAGE/lib/arm64-v8a" "$STAGE/assets/tts"
-cp "${NEO_LIBS[@]}" "$STAGE/lib/arm64-v8a/"
+cp "${NEO_LIBS[@]}" "$PROXY_BIN" "$STAGE/lib/arm64-v8a/"
 cp -r "$NEO_ASSETS"/* "$STAGE/assets/tts/"
 ( cd "$STAGE" && zip -0 -q -r "$OUT/unsigned.apk" lib assets )
 
