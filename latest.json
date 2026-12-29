@@ -1,7 +1,7 @@
 {
-  "version": "1.33",
-  "apk_url": "https://aka.doubaocdn.com/s/DJqLiKzxbt",
-  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.33/TXTReader-v1.33.apk",
-  "sha256": "ed9db64ec637c7c8238b08799cfa4596c19d869511afdcc12f8ef56da728ecd6",
-  "notes": "修复内置代理订阅获取（使用 Clash UA，避免订阅被 Cloudflare 拦截）并预置订阅自动启动；修复内置书因初始化顺序异常不显示、书丢失后不自动恢复的问题；启动后自动检测速读谷连通性。"
+  "version": "1.34",
+  "apk_url": "https://aka.doubaocdn.com/s/ahq1phZPL5",
+  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.34/TXTReader-v1.34.apk",
+  "sha256": "f69a62e378748abba6b7fa95561821b47f8d6ad53153c11a2c91a9dc606593cb",
+  "notes": "新增「有声小说」模块：支持导入手机本地音频（可多选章节音频自动排序成章），按章节播放、进度记忆、0.8×–2.0× 倍速、定时关闭、后台播放与锁屏继续播放，主页新增「有声」入口。"
 }
