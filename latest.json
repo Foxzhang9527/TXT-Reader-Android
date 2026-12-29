@@ -1,0 +1,7 @@
+{
+  "version": "1.24",
+  "apk_url": "https://aka.doubaocdn.com/s/G7a9qENApA",
+  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.24/TXTReader-v1.24.apk",
+  "sha256": "2e03549cfbeb9f9686e9a4b44ebd14fe64473e7b20b00ad92f2a51906edd9398",
+  "notes": "v1.24: 检查更新改为国内直连：优先读取更新清单（raw.githubusercontent.com / jsDelivr 镜像），安装包从豆包 CDN 直接下载，不用开代理；清单不可用时仍回退 GitHub API。"
+}

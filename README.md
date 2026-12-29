@@ -10,7 +10,7 @@ A lightweight offline TXT novel reader for Android, packaged as a single APK (no
 - **Shelf** – long-press a cover to delete that single book (protected against the Android text-selection/context menu), or tap **多选** (multi-select) to pick several books and delete them in one go.
 - **Online search** – built-in free source (bxwx9.org) plus Legado/阅读-style JSON book-source import (HTML/CSS rules only; JS and JSON rule sources are not supported). Whole books can be downloaded straight into the shelf; newly imported book sources are enabled by default.
 - **Listen mode (built-in offline voice)** – reads chapters aloud sentence by sentence with the bundled **Kokoro v1.1 full-precision Chinese model** (sherpa-onnx runtime + kokoro-multi-lang-v1_1, 24 kHz, 103 speakers, no network and no system TTS engine required). Six Chinese female voices are selectable in Settings (自然女声 / 温柔女声 / 清亮女声 / 知性女声 / 御姐女声 / 清甜女声), with pitch / speed / volume adjusted per sentence from the text (dialogue, anger, sadness, excitement, …) and peak normalization for loud, clear playback. A system-TTS engine can be selected in Settings as a fallback. Tapping *开启听书* from the home Settings tab automatically opens the most recently read book (or the first book on the shelf) and continues from the last reading position. The previous MeloTTS model and the older 8 kHz aishell3 model have been removed.
-- **In-app update** – on startup (and via the *检查更新* link on the shelf) the app queries the latest GitHub Release of this repository and offers to download a newer APK through the system download manager.
+- **In-app update (works without a proxy in mainland China)** – on startup (and via the *检查更新* link on the shelf) the app first reads `latest.json` from `raw.githubusercontent.com`, falling back to the jsDelivr mirror; the manifest points `apk_url` at a direct domestic CDN download (usually `aka.doubaocdn.com`). If both manifests are unreachable it falls back to the GitHub Releases API. A newer version shows a banner and offers to download the APK through the system download manager.
 
 ## Project layout
 
@@ -32,7 +32,7 @@ Requirements: JDK 17, Android SDK (build-tools + a platform jar).
 
 ```bash
 python3 tools/decode_assets.py      # once, restores icons + signing keystore
-APK_NAME=TXTReader-v1.23.apk bash app/build.sh
+APK_NAME=TXTReader-v1.24.apk bash app/build.sh
 ```
 
 The build also needs the bundled offline TTS files (not stored in git) under `app/vendor/`:
@@ -55,9 +55,13 @@ Optionally place `seed-*.txt` files under `app/assets/` (plus matching entries i
 
 Every push that changes `app/**` or the workflow file triggers `.github/workflows/release.yml`: the runner builds the APK with the project keystore and publishes/updates the GitHub Release `v<versionName>` with asset `TXTReader-v<versionName>.apk`.
 
-Installed apps poll `https://api.github.com/repos/Foxzhang9527/TXT-Reader-Android/releases/latest`. If the release tag is newer than the installed `versionName`, a banner appears on the shelf; tapping it downloads the APK and hands it to the system installer. Because the signing key is identical, the new version installs over the old one and keeps all books and reading progress.
+Installed apps read `latest.json` from `https://raw.githubusercontent.com/Foxzhang9527/TXT-Reader-Android/main/latest.json`, then `https://cdn.jsdelivr.net/gh/Foxzhang9527/TXT-Reader-Android@main/latest.json`, and fall back to `https://api.github.com/repos/Foxzhang9527/TXT-Reader-Android/releases/latest`. If the version is newer than the installed `versionName`, a banner appears on the shelf; tapping it downloads the APK from `apk_url` (a direct domestic CDN link) and hands it to the system installer. Because the signing key is identical, the new version installs over the old one and keeps all books and reading progress.
 
-To ship a new version: bump `android:versionCode` and `android:versionName` in `app/AndroidManifest.xml`, push to `main`, wait for the workflow to finish.
+To ship a new version:
+
+1. Bump `android:versionCode` and `android:versionName` in `app/AndroidManifest.xml` and push to `main`; wait for the workflow to finish.
+2. Upload the built APK to the CDN and get its direct URL.
+3. Run `python3 tools/make_update_manifest.py --apk <apk> --url <cdn-url> --notes "..."` and push the updated `latest.json` to `main`.
 
 ## Notes
 
