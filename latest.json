@@ -1,7 +1,7 @@
 {
-  "version": "1.27",
-  "apk_url": "https://aka.doubaocdn.com/s/5uVFG796Gu",
-  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.27/TXTReader-v1.27.apk",
-  "sha256": "8e3a5f36d6f247862c1aaa0ae3bb37d69dc0a2f6d47b7f233cdc450761ae7c11",
-  "notes": "测试免代理更新：保持 Kokoro v1.0 标准普通话语音与其他功能不变，仅更新版本号用于验证 App 内直接检查并下载更新。"
+  "version": "1.29",
+  "apk_url": "https://aka.doubaocdn.com/s/g12tv78h6Y",
+  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.29/TXTReader-v1.29.apk",
+  "sha256": "930f69fd49cb41b947afbbaf0858478f24d279aa8ec77b8dc1055e335ca2dcaa",
+  "notes": "更新检查增强：新增 GitHub Contents API 与多个 raw 代理并选版本最高的清单；手动检查结果改为弹窗提示，检查中按钮显示“检查中…”。请从 v1.28 测试无代理升级到本版本。"
 }
