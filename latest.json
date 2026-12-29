@@ -1,7 +1,7 @@
 {
-  "version": "1.29",
-  "apk_url": "https://aka.doubaocdn.com/s/g12tv78h6Y",
-  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.29/TXTReader-v1.29.apk",
-  "sha256": "930f69fd49cb41b947afbbaf0858478f24d279aa8ec77b8dc1055e335ca2dcaa",
-  "notes": "更新检查增强：新增 GitHub Contents API 与多个 raw 代理并选版本最高的清单；手动检查结果改为弹窗提示，检查中按钮显示“检查中…”。请从 v1.28 测试无代理升级到本版本。"
+  "version": "1.30",
+  "apk_url": "https://aka.doubaocdn.com/s/gIIgtQwkvr",
+  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.30/TXTReader-v1.30.apk",
+  "sha256": "d3bcc95bf144c4a66b7813fa851f4c5fc9846f93d63bd72e02f8d94a3225235c",
+  "notes": "在线找书支持连载追更：记住原书源，书架新增「追更」按钮，启动/切回 App 时自动检查并下载新增章节，保留阅读进度。另优化章节标题去重。"
 }

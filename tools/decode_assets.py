@@ -20,6 +20,7 @@
 - app/assets/page-patch-v16.gz.b64.part*          -> more rules applied on top of v15 (if present)
 - app/assets/page-patch-v17.gz.b64.part*          -> more rules applied on top of v16 (if present)
 - app/assets/page-patch-v18.gz.b64.part*          -> more rules applied on top of v17 (if present)
+- app/assets/page-patch-v19.gz.b64.part*          -> more rules applied on top of v18 (if present)
 - app/b64src/**.gz.b64.partNN                     -> app/src/** (Java sources, gzip + base64)
 
 If a "<name>.b64.fix" file sits next to a .b64 file, its "index=char" lines
@@ -63,7 +64,7 @@ if parts:
     out.write_bytes(gzip.decompress(base64.b64decode(blob)))
     print("restored", out.relative_to(root), f"({out.stat().st_size} bytes)")
 
-    for pname in ("page-patch-v3.gz.b64.part*", "page-patch-v4.gz.b64.part*", "page-patch-v5.gz.b64.part*", "page-patch-v6.gz.b64.part*", "page-patch-v7.gz.b64.part*", "page-patch-v8.gz.b64.part*", "page-patch-v9.gz.b64.part*", "page-patch-v10.gz.b64.part*", "page-patch-v11.gz.b64.part*", "page-patch-v12.gz.b64.part*", "page-patch-v13.gz.b64.part*", "page-patch-v14.gz.b64.part*", "page-patch-v15.gz.b64.part*", "page-patch-v16.gz.b64.part*", "page-patch-v17.gz.b64.part*", "page-patch-v18.gz.b64.part*"):
+    for pname in ("page-patch-v3.gz.b64.part*", "page-patch-v4.gz.b64.part*", "page-patch-v5.gz.b64.part*", "page-patch-v6.gz.b64.part*", "page-patch-v7.gz.b64.part*", "page-patch-v8.gz.b64.part*", "page-patch-v9.gz.b64.part*", "page-patch-v10.gz.b64.part*", "page-patch-v11.gz.b64.part*", "page-patch-v12.gz.b64.part*", "page-patch-v13.gz.b64.part*", "page-patch-v14.gz.b64.part*", "page-patch-v15.gz.b64.part*", "page-patch-v16.gz.b64.part*", "page-patch-v17.gz.b64.part*", "page-patch-v18.gz.b64.part*", "page-patch-v19.gz.b64.part*"):
         patch = sorted(app.glob("assets/" + pname))
         if not patch:
             continue
