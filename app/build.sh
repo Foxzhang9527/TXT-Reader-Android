@@ -44,8 +44,10 @@ KOTLIN_JAR="$VENDOR/kotlin-stdlib.jar"
 NEO_LIBS=("$VENDOR/jni/arm64-v8a/libonnxruntime.so" "$VENDOR/jni/arm64-v8a/libsherpa-onnx-jni.so")
 NEO_ASSETS="$VENDOR/assets/tts"
 for f in "$SHERPA_JAR" "$KOTLIN_JAR" "${NEO_LIBS[@]}" \
-         "$NEO_ASSETS/model.onnx" "$NEO_ASSETS/lexicon.txt" "$NEO_ASSETS/tokens.txt" \
-         "$NEO_ASSETS/phone.fst" "$NEO_ASSETS/date.fst" "$NEO_ASSETS/number.fst"; do
+         "$NEO_ASSETS/model.onnx" "$NEO_ASSETS/voices.bin" "$NEO_ASSETS/tokens.txt" \
+         "$NEO_ASSETS/lexicon-us-en.txt" "$NEO_ASSETS/lexicon-zh.txt" \
+         "$NEO_ASSETS/phone-zh.fst" "$NEO_ASSETS/date-zh.fst" "$NEO_ASSETS/number-zh.fst" \
+         "$NEO_ASSETS/espeak-ng-data/phontab" "$NEO_ASSETS/dict/jieba.dict.utf8"; do
   if [ ! -f "$f" ]; then
     echo "missing bundled TTS file: $f" >&2
     echo "(see .github/workflows/release.yml 'Fetch on-device TTS' step for how they are prepared)" >&2
@@ -93,7 +95,7 @@ find "$OUT/cls" -name '*.class' > "$OUT/classes.txt"
 STAGE="$OUT/apkstage"
 mkdir -p "$STAGE/lib/arm64-v8a" "$STAGE/assets/tts"
 cp "${NEO_LIBS[@]}" "$STAGE/lib/arm64-v8a/"
-cp "$NEO_ASSETS"/* "$STAGE/assets/tts/"
+cp -r "$NEO_ASSETS"/* "$STAGE/assets/tts/"
 ( cd "$STAGE" && zip -0 -q -r "$OUT/unsigned.apk" lib assets )
 
 # 6. align
