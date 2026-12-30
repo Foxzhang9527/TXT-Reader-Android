@@ -96,6 +96,12 @@ find "$OUT/cls" -name '*.class' > "$OUT/classes.txt"
 STAGE="$OUT/apkstage"
 mkdir -p "$STAGE/lib/arm64-v8a" "$STAGE/assets/tts"
 cp "${NEO_LIBS[@]}" "$PROXY_BIN" "$STAGE/lib/arm64-v8a/"
+TD_DIR="$VENDOR/jni/arm64-v8a"
+if [ -f "$TD_DIR/libtdjson.so" ] && [ -f "$TD_DIR/libtdjni.so" ]; then
+  cp "$TD_DIR/libtdjson.so" "$TD_DIR/libtdjni.so" "$STAGE/lib/arm64-v8a/"
+else
+  echo "WARN: TDLib native libs not found; Telegram module will be unavailable in this build" >&2
+fi
 cp -r "$NEO_ASSETS"/* "$STAGE/assets/tts/"
 ( cd "$STAGE" && zip -0 -q -r "$OUT/unsigned.apk" lib assets )
 
