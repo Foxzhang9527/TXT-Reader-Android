@@ -1,7 +1,7 @@
 {
-  "version": "1.46",
-  "apk_url": "https://aka.doubaocdn.com/s/7hwKbqG4Rf",
-  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.46/TXTReader-v1.46.apk",
-  "sha256": "cd2f1a93a4e354928ef82c307897567f6a254c902c54c491d7d0269d1b3a8817",
-  "notes": "内置代理改为自动优选：启动时用订阅里全部节点生成 url-test 测速分组，每 5 分钟自动选延迟最低的节点，节点失效自动切换。"
+  "version": "1.47",
+  "apk_url": "https://aka.doubaocdn.com/s/MQFgjKoZFE",
+  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.47/TXTReader-v1.47.apk",
+  "sha256": "06c029c3745a8c419a72b79828db1203c82abb35c85d970e20551a1fad7da465",
+  "notes": "电报会话消息分页加载：自动连续拉取更早消息（最多 8 页/200 条），底部显示已加载条数并可点「加载更多更早消息」，不再只显示最新一条；补全贴纸显示。"
 }
