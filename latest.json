@@ -1,7 +1,7 @@
 {
-  "version": "1.52",
-  "apk_url": "https://aka.doubaocdn.com/s/tO372SAMuU",
-  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.52/TXTReader-v1.52.apk",
-  "sha256": "b963ad3cdb9e5ad27cbb7ae4849c12392118af885f3d7c648be0b2b8c4676169",
-  "notes": "去掉目录页顶部两句操作提示；移除多余的手动书源代理（保留 Telegram/在线找书共用的内置代理）；修复内置代理启动中 Telegram 抢先直连、停止时启动中的代理又自行启动等竞态问题。"
+  "version": "1.53",
+  "apk_url": "https://aka.doubaocdn.com/s/pkhcJqOzUf",
+  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.53/TXTReader-v1.53.apk",
+  "sha256": "f81c2a9714c1e3c4ad0a078ec9bbe43518fc6884b62ca26a025da5b343cd4f0f",
+  "notes": "电报历史消息不再限制 200 条：每页请求 100 条，进入会话自动加载约 500 条，底部可继续点「加载更多更早消息」无限往后翻，直到没有更早消息。"
 }
