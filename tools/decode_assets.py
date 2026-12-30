@@ -10,17 +10,17 @@
 - app/assets/page-patch-v6.gz.b64.part*           -> more rules applied on top of v5 (if present)
 - app/assets/page-patch-v7.gz.b64.part*           -> more rules applied on top of v6 (if present)
 - app/assets/page-patch-v8.gz.b64.part*           -> more rules applied on top of v7 (if present)
-- app/assets/page-patch-v9.gz.b64.part*           -> more rules applied on top of v8 (if present)
-- app/assets/page-patch-v10.gz.b64.part*          -> more rules applied on top of v9 (if present)
-- app/assets/page-patch-v11.gz.b64.part*          -> more rules applied on top of v10 (if present)
-- app/assets/page-patch-v12.gz.b64.part*          -> more rules applied on top of v11 (if present)
-- app/assets/page-patch-v13.gz.b64.part*          -> more rules applied on top of v12 (if present)
-- app/assets/page-patch-v14.gz.b64.part*          -> more rules applied on top of v13 (if present)
-- app/assets/page-patch-v15.gz.b64.part*          -> more rules applied on top of v14 (if present)
-- app/assets/page-patch-v16.gz.b64.part*          -> more rules applied on top of v15 (if present)
-- app/assets/page-patch-v17.gz.b64.part*          -> more rules applied on top of v16 (if present)
-- app/assets/page-patch-v18.gz.b64.part*          -> more rules applied on top of v17 (if present)
-- app/assets/page-patch-v19.gz.b64.part*          -> more rules applied on top of v18 (if present)
+- app/assets/page-patch-v9.gz.b64.part*           -> rules applied on top of v8 (if present)
+- app/assets/page-patch-v10.gz.b64.part*          -> rules applied on top of v9 (if present)
+- app/assets/page-patch-v11.gz.b64.part*          -> rules applied on top of v10 (if present)
+- app/assets/page-patch-v12.gz.b64.part*          -> rules applied on top of v11 (if present)
+- app/assets/page-patch-v13.gz.b64.part*          -> rules applied on top of v12 (if present)
+- app/assets/page-patch-v14.gz.b64.part*          -> rules applied on top of v13 (if present)
+- app/assets/page-patch-v15.gz.b64.part*          -> rules applied on top of v14 (if present)
+- app/assets/page-patch-v16.gz.b64.part*          -> rules applied on top of v15 (if present)
+- app/assets/page-patch-v17.gz.b64.part*          -> rules applied on top of v16 (if present)
+- app/assets/page-patch-v18.gz.b64.part*          -> rules applied on top of v17 (if present)
+- app/assets/page-patch-v19.gz.b64.part*          -> rules applied on top of v18 (if present)
 - app/b64src/**.gz.b64.partNN                     -> app/src/** (Java sources, gzip + base64)
 
 If a "<name>.b64.fix" file sits next to a .b64 file, its "index=char" lines
@@ -64,7 +64,7 @@ if parts:
     out.write_bytes(gzip.decompress(base64.b64decode(blob)))
     print("restored", out.relative_to(root), f"({out.stat().st_size} bytes)")
 
-    for pname in ("page-patch-v3.gz.b64.part*", "page-patch-v4.gz.b64.part*", "page-patch-v5.gz.b64.part*", "page-patch-v6.gz.b64.part*", "page-patch-v7.gz.b64.part*", "page-patch-v8.gz.b64.part*", "page-patch-v9.gz.b64.part*", "page-patch-v10.gz.b64.part*", "page-patch-v11.gz.b64.part*", "page-patch-v12.gz.b64.part*", "page-patch-v13.gz.b64.part*", "page-patch-v14.gz.b64.part*", "page-patch-v15.gz.b64.part*", "page-patch-v16.gz.b64.part*", "page-patch-v17.gz.b64.part*", "page-patch-v18.gz.b64.part*", "page-patch-v19.gz.b64.part*", "page-patch-v20.gz.b64.part*", "page-patch-v21.gz.b64.part*", "page-patch-v22.gz.b64.part*", "page-patch-v23.gz.b64.part*", "page-patch-v24.gz.b64.part*", "page-patch-v25.gz.b64.part*", "page-patch-v26.gz.b64.part*", "page-patch-v27.gz.b64.part*", "page-patch-v28.gz.b64.part*", "page-patch-v29.gz.b64.part*", "page-patch-v30.gz.b64.part*", "page-patch-v31.gz.b64.part*", "page-patch-v32.gz.b64.part*", "page-patch-v33.gz.b64.part*", "page-patch-v34.gz.b64.part*", "page-patch-v35.gz.b64.part*", "page-patch-v36.gz.b64.part*", "page-patch-v37.gz.b64.part*", "page-patch-v38.gz.b64.part*"):
+    for pname in ("page-patch-v3.gz.b64.part*", "page-patch-v4.gz.b64.part*", "page-patch-v5.gz.b64.part*", "page-patch-v6.gz.b64.part*", "page-patch-v7.gz.b64.part*", "page-patch-v8.gz.b64.part*", "page-patch-v9.gz.b64.part*", "page-patch-v10.gz.b64.part*", "page-patch-v11.gz.b64.part*", "page-patch-v12.gz.b64.part*", "page-patch-v13.gz.b64.part*", "page-patch-v14.gz.b64.part*", "page-patch-v15.gz.b64.part*", "page-patch-v16.gz.b64.part*", "page-patch-v17.gz.b64.part*", "page-patch-v18.gz.b64.part*", "page-patch-v19.gz.b64.part*", "page-patch-v20.gz.b64.part*", "page-patch-v21.gz.b64.part*", "page-patch-v22.gz.b64.part*", "page-patch-v23.gz.b64.part*", "page-patch-v24.gz.b64.part*", "page-patch-v25.gz.b64.part*", "page-patch-v26.gz.b64.part*", "page-patch-v27.gz.b64.part*", "page-patch-v28.gz.b64.part*", "page-patch-v29.gz.b64.part*", "page-patch-v30.gz.b64.part*", "page-patch-v31.gz.b64.part*", "page-patch-v32.gz.b64.part*", "page-patch-v33.gz.b64.part*", "page-patch-v34.gz.b64.part*", "page-patch-v35.gz.b64.part*", "page-patch-v36.gz.b64.part*", "page-patch-v37.gz.b64.part*", "page-patch-v38.gz.b64.part*", "page-patch-v39.gz.b64.part*"):
         patch = sorted(app.glob("assets/" + pname))
         if not patch:
             continue
