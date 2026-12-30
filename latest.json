@@ -1,7 +1,7 @@
 {
-  "version": "1.37",
-  "apk_url": "https://aka.doubaocdn.com/s/QsNvuwY7WT",
-  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.37/TXTReader-v1.37.apk",
-  "sha256": "b536c7e9210b5552cd5e634500e58a044a17e278e5a705554ea02c43641c0d07",
-  "notes": "修复电报登录卡住：检测到 VPN 时电报直接走系统 VPN，不再强行走内置代理；内置代理未启动时自动回退系统网络；显示 Telegram 网络连接状态，未连上服务器时不会重复发送验证码。"
+  "version": "1.38",
+  "apk_url": "https://aka.doubaocdn.com/s/IYuvCVUNVu",
+  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.38/TXTReader-v1.38.apk",
+  "sha256": "3395794ae41fc79f238c40fc21eeaada0cd29da40807a7a66a0bdb02943f8230",
+  "notes": "修复电报登录 API_ID_INVALID：改为预置可用的 Telegram 开发信息（api_id/api_hash），仍可在页面自行修改；已有错误配置会自动重置。"
 }
