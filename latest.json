@@ -1,7 +1,7 @@
 {
-  "version": "1.58",
-  "apk_url": "https://aka.doubaocdn.com/s/j8xrNgCFMT",
-  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.58/TXTReader-v1.58.apk",
-  "sha256": "23dd61174bc6778a7373fbd6814746db23e5c5dc9d18275312c0dce450a37269",
-  "notes": "阅读页底部导航改为「目录、听书、自动阅读」三个按钮；听书和自动阅读均为点一下开启、再点一下关闭，听书时按钮栏保留在底部可随时关闭。"
+  "version": "1.59",
+  "apk_url": "https://aka.doubaocdn.com/s/ACATUOp0QL",
+  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.59/TXTReader-v1.59.apk",
+  "sha256": "4781abb376dd9d396357f9dfc964d252ae0e5efed1b3720ad83156744eb2e804",
+  "notes": "电报收藏修复极搜等消息内链接/网页预览无法点击的问题，点击链接直接用系统浏览器打开；会话页右上角新增「删除记录」，可清空当前会话聊天记录（同步删除 Telegram 服务端，需二次确认）。"
 }
