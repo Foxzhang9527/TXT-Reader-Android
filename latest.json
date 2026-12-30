@@ -1,7 +1,7 @@
 {
-  "version": "1.48",
-  "apk_url": "https://aka.doubaocdn.com/s/XU8htgFqKS",
-  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.48/TXTReader-v1.48.apk",
-  "sha256": "3ff23e9914357acbe02a13b98825f7ed6d19ee554c37282efd030719da18939d",
-  "notes": "修复阅读时点「目录」可能同时弹出阅读设置并卡住：目录与设置面板互斥、进入阅读时清理遗留弹层；导入新书后自动切到「未分组」；代理订阅节点解析更稳；电报消息加载失败可直接重试、切换会话不再串消息。"
+  "version": "1.49",
+  "apk_url": "https://aka.doubaocdn.com/s/TbW7bzYowA",
+  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.49/TXTReader-v1.49.apk",
+  "sha256": "c13188e7b553052ef10c1f4283c324c362d179d2c0859b807c3d88aa23715b93",
+  "notes": "修复电报收藏会话加载更早消息时报 from_message_id 400：翻页改用最后一条消息 ID + offset=-1，兼容频道前缀消息 ID；错误后点「重试」可继续加载。"
 }
