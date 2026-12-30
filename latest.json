@@ -1,7 +1,7 @@
 {
-  "version": "1.53",
-  "apk_url": "https://aka.doubaocdn.com/s/pkhcJqOzUf",
-  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.53/TXTReader-v1.53.apk",
-  "sha256": "f81c2a9714c1e3c4ad0a078ec9bbe43518fc6884b62ca26a025da5b343cd4f0f",
-  "notes": "电报历史消息不再限制 200 条：每页请求 100 条，进入会话自动加载约 500 条，底部可继续点「加载更多更早消息」无限往后翻，直到没有更早消息。"
+  "version": "1.54",
+  "apk_url": "https://aka.doubaocdn.com/s/xOGSpBWirg",
+  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.54/TXTReader-v1.54.apk",
+  "sha256": "96f564a76a4e8877788d0fff40c33327357a3f48cdb264655865170c7e8e4836",
+  "notes": "有声小说支持长按标题改名（播放器页标题也可长按），只修改软件内显示名称，不改音频文件；改名后列表、播放页和底部迷你条同步更新。"
 }
