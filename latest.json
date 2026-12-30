@@ -1,7 +1,7 @@
 {
-  "version": "1.54",
-  "apk_url": "https://aka.doubaocdn.com/s/xOGSpBWirg",
-  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.54/TXTReader-v1.54.apk",
-  "sha256": "96f564a76a4e8877788d0fff40c33327357a3f48cdb264655865170c7e8e4836",
-  "notes": "有声小说支持长按标题改名（播放器页标题也可长按），只修改软件内显示名称，不改音频文件；改名后列表、播放页和底部迷你条同步更新。"
+  "version": "1.55",
+  "apk_url": "https://aka.doubaocdn.com/s/09WQ4SkiVf",
+  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.55/TXTReader-v1.55.apk",
+  "sha256": "3c7ea5594d48aae44c14d30f9c3ad6d72d26e140b3ee0911640c26cf720a06be",
+  "notes": "电报收藏会话页的「返回列表 + 会话标题」导航栏改为吸顶固定，翻到列表底部也不用再滑回顶部返回。"
 }
