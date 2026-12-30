@@ -5,6 +5,7 @@
 - app/assets/index-v2.gz.b64.part*                -> app/assets/index.html (gzip + base64)
   (falls back to the older app/assets/index.html.gz.b64.part* chunks if the v2 ones are absent)
 - app/assets/page-patch-v3.gz.b64.part*           -> JSON [[old,new],...] rules applied to index.html
+- app/assets/page-patch-v26.gz.b64.part*          -> more rules applied on top of v25 (if present)
 - app/assets/page-patch-v25.gz.b64.part*          -> more rules applied on top of v24 (if present)
 - app/assets/page-patch-v24.gz.b64.part*          -> more rules applied on top of v23 (if present)
 - app/assets/page-patch-v4.gz.b64.part*           -> more rules applied on top of v3 (if present)
@@ -66,7 +67,7 @@ if parts:
     out.write_bytes(gzip.decompress(base64.b64decode(blob)))
     print("restored", out.relative_to(root), f"({out.stat().st_size} bytes)")
 
-    for pname in ("page-patch-v3.gz.b64.part*", "page-patch-v4.gz.b64.part*", "page-patch-v5.gz.b64.part*", "page-patch-v6.gz.b64.part*", "page-patch-v7.gz.b64.part*", "page-patch-v8.gz.b64.part*", "page-patch-v9.gz.b64.part*", "page-patch-v10.gz.b64.part*", "page-patch-v11.gz.b64.part*", "page-patch-v12.gz.b64.part*", "page-patch-v13.gz.b64.part*", "page-patch-v14.gz.b64.part*", "page-patch-v15.gz.b64.part*", "page-patch-v16.gz.b64.part*", "page-patch-v17.gz.b64.part*", "page-patch-v18.gz.b64.part*", "page-patch-v19.gz.b64.part*", "page-patch-v20.gz.b64.part*", "page-patch-v21.gz.b64.part*", "page-patch-v22.gz.b64.part*", "page-patch-v23.gz.b64.part*", "page-patch-v24.gz.b64.part*", "page-patch-v25.gz.b64.part*"):
+    for pname in ("page-patch-v3.gz.b64.part*", "page-patch-v4.gz.b64.part*", "page-patch-v5.gz.b64.part*", "page-patch-v6.gz.b64.part*", "page-patch-v7.gz.b64.part*", "page-patch-v8.gz.b64.part*", "page-patch-v9.gz.b64.part*", "page-patch-v10.gz.b64.part*", "page-patch-v11.gz.b64.part*", "page-patch-v12.gz.b64.part*", "page-patch-v13.gz.b64.part*", "page-patch-v14.gz.b64.part*", "page-patch-v15.gz.b64.part*", "page-patch-v16.gz.b64.part*", "page-patch-v17.gz.b64.part*", "page-patch-v18.gz.b64.part*", "page-patch-v19.gz.b64.part*", "page-patch-v20.gz.b64.part*", "page-patch-v21.gz.b64.part*", "page-patch-v22.gz.b64.part*", "page-patch-v23.gz.b64.part*", "page-patch-v24.gz.b64.part*", "page-patch-v25.gz.b64.part*", "page-patch-v26.gz.b64.part*"):
         patch = sorted(app.glob("assets/" + pname))
         if not patch:
             continue

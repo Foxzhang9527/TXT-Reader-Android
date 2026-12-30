@@ -1,7 +1,7 @@
 {
-  "version": "1.36",
-  "apk_url": "https://aka.doubaocdn.com/s/5oD6sLNU9n",
-  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.36/TXTReader-v1.36.apk",
-  "sha256": "60bf98515a0a92bd8a700d577d24b8eec97975d792c4c42e9b5785ee28a3de64",
-  "notes": "登录体验优化：修复发送验证码重复点击报错，发送中自动锁定按钮；验证码页新增「没收到验证码？重新发送」；自动记住手机号，下次登录直接带入。"
+  "version": "1.37",
+  "apk_url": "https://aka.doubaocdn.com/s/QsNvuwY7WT",
+  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.37/TXTReader-v1.37.apk",
+  "sha256": "b536c7e9210b5552cd5e634500e58a044a17e278e5a705554ea02c43641c0d07",
+  "notes": "修复电报登录卡住：检测到 VPN 时电报直接走系统 VPN，不再强行走内置代理；内置代理未启动时自动回退系统网络；显示 Telegram 网络连接状态，未连上服务器时不会重复发送验证码。"
 }
