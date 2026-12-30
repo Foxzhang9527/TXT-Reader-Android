@@ -1,7 +1,7 @@
 {
-  "version": "1.45",
-  "apk_url": "https://aka.doubaocdn.com/s/78cNiRRjFj",
-  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.45/TXTReader-v1.45.apk",
-  "sha256": "9d5d2a73f46bb63211fd3fa0264b56a308f7cfe50b129362a2342ca18b4f5d4c",
-  "notes": "修复电报收藏文件夹读取超时：兼容 TDLib 文件夹名称的多种结构（避免解析异常），同步期间显示实时状态并延长等待时间至 90 秒。"
+  "version": "1.46",
+  "apk_url": "https://aka.doubaocdn.com/s/7hwKbqG4Rf",
+  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.46/TXTReader-v1.46.apk",
+  "sha256": "cd2f1a93a4e354928ef82c307897567f6a254c902c54c491d7d0269d1b3a8817",
+  "notes": "内置代理改为自动优选：启动时用订阅里全部节点生成 url-test 测速分组，每 5 分钟自动选延迟最低的节点，节点失效自动切换。"
 }
