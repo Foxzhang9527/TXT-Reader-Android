@@ -1,7 +1,7 @@
 {
-  "version": "1.35",
-  "apk_url": "https://aka.doubaocdn.com/s/yK7ExDQx4q",
-  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.35/TXTReader-v1.35.apk",
-  "sha256": "de773f3392afd598c0b71679ce8c22b31d87dbd1465dd1dd6ae0137d783c0b9b",
-  "notes": "新增「电报」模块：登录你自己的 Telegram 账号后读取名为「收藏」的聊天文件夹，浏览会话/消息，下载文件，音频可一键导入有声小说、TXT 可导入书架；内置代理已加入 Telegram 分流。"
+  "version": "1.36",
+  "apk_url": "https://aka.doubaocdn.com/s/5oD6sLNU9n",
+  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.36/TXTReader-v1.36.apk",
+  "sha256": "60bf98515a0a92bd8a700d577d24b8eec97975d792c4c42e9b5785ee28a3de64",
+  "notes": "登录体验优化：修复发送验证码重复点击报错，发送中自动锁定按钮；验证码页新增「没收到验证码？重新发送」；自动记住手机号，下次登录直接带入。"
 }
