@@ -1,7 +1,7 @@
 {
-  "version": "1.42",
-  "apk_url": "https://aka.doubaocdn.com/s/B2dv6QYJEk",
-  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.42/TXTReader-v1.42.apk",
-  "sha256": "d3d150e5ff320f7dbf5151e92ac14d9cd64edb9727714c2687d054b29eee717c",
-  "notes": "目录页新增小说分组/分类：提供玄幻、都市等分类筛选，可多选书籍后归到分类，也能新建自定义分类。"
+  "version": "1.43",
+  "apk_url": "https://aka.doubaocdn.com/s/a6EmQrWJOT",
+  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.43/TXTReader-v1.43.apk",
+  "sha256": "a10663bed3cd48b2dacac1b6146e99c343638c0c9162ceb3dd2effb8e49f1f25",
+  "notes": "优化电报收藏页面加载：显示连接进度，连接成功后再拉取聊天文件夹；检测到 VPN 自动改走系统 VPN 直连；修复文件夹名称解析。"
 }
