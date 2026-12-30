@@ -1,7 +1,7 @@
 {
-  "version": "1.60",
-  "apk_url": "https://aka.doubaocdn.com/s/DVu2bUzbW9",
-  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.60/TXTReader-v1.60.apk",
-  "sha256": "ab6d6bc899222f023c9d8165006fa154a8cd5957975b6e5aea9ce20812ae7e24",
-  "notes": "修复进入主页「设置」时电报会话的「返回列表」标题栏盖住设置项的问题；设置页层级调整到返回栏之上。"
+  "version": "1.61",
+  "apk_url": "https://aka.doubaocdn.com/s/T2aj5uL4Os",
+  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.61/TXTReader-v1.61.apk",
+  "sha256": "2db109c16911dfa22628c723886d39fdaf410c864ea8b5cdae0c067500b5aa83",
+  "notes": "修复电报视频点击在线播放后因文件尚未写入而卡住不播的问题，增加下载进度与播放失败提示并支持自动重试；「删除记录」按钮现在只在极搜会话显示，其他会话不再显示。"
 }
