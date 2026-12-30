@@ -1,7 +1,7 @@
 {
-  "version": "1.41",
-  "apk_url": "https://aka.doubaocdn.com/s/k7Ddq5Uv2d",
-  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.41/TXTReader-v1.41.apk",
-  "sha256": "297fa4f6897e3fee7f0bfdd28f7a2778380ea60fa3445f7bd88a5cde71bd6249",
-  "notes": "修复电报「正在读取账号的聊天文件夹…」一直不出结果的问题：登录后主动触发同步聊天文件夹并自动重试。"
+  "version": "1.42",
+  "apk_url": "https://aka.doubaocdn.com/s/B2dv6QYJEk",
+  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.42/TXTReader-v1.42.apk",
+  "sha256": "d3d150e5ff320f7dbf5151e92ac14d9cd64edb9727714c2687d054b29eee717c",
+  "notes": "目录页新增小说分组/分类：提供玄幻、都市等分类筛选，可多选书籍后归到分类，也能新建自定义分类。"
 }
