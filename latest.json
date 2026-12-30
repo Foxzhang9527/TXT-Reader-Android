@@ -1,7 +1,7 @@
 {
-  "version": "1.57",
-  "apk_url": "https://aka.doubaocdn.com/s/I1YkIGA3C9",
-  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.57/TXTReader-v1.57.apk",
-  "sha256": "e5c4c8685fa88dfde730793ab03c5f88e857788446f056275c9b6e91b6b410f2",
-  "notes": "电报会话页新增消息输入发送、消息内按钮点击（回调/链接/复制）和消息内图片查看：支持内联键盘按钮、图片懒加载全屏查看及图片文件预览。"
+  "version": "1.58",
+  "apk_url": "https://aka.doubaocdn.com/s/j8xrNgCFMT",
+  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.58/TXTReader-v1.58.apk",
+  "sha256": "23dd61174bc6778a7373fbd6814746db23e5c5dc9d18275312c0dce450a37269",
+  "notes": "阅读页底部导航改为「目录、听书、自动阅读」三个按钮；听书和自动阅读均为点一下开启、再点一下关闭，听书时按钮栏保留在底部可随时关闭。"
 }
