@@ -1,7 +1,7 @@
 {
-  "version": "1.56",
-  "apk_url": "https://aka.doubaocdn.com/s/dK8TCI1q2U",
-  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.56/TXTReader-v1.56.apk",
-  "sha256": "2f38de9e0c184a0cbeeaa481ccb1a920b6a99ae37bbac707fa37c0d97a86c6cb",
-  "notes": "修复电报历史消息翻页参数，自动连续加载更早消息直到取完（单批最多约1万条），不再漏消息；收藏会话列表自动将「极搜」置顶并显示置顶标记。"
+  "version": "1.57",
+  "apk_url": "https://aka.doubaocdn.com/s/I1YkIGA3C9",
+  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.57/TXTReader-v1.57.apk",
+  "sha256": "e5c4c8685fa88dfde730793ab03c5f88e857788446f056275c9b6e91b6b410f2",
+  "notes": "电报会话页新增消息输入发送、消息内按钮点击（回调/链接/复制）和消息内图片查看：支持内联键盘按钮、图片懒加载全屏查看及图片文件预览。"
 }
