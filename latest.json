@@ -1,7 +1,7 @@
 {
-  "version": "1.51",
-  "apk_url": "https://aka.doubaocdn.com/s/2kLp2D700K",
-  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.51/TXTReader-v1.51.apk",
-  "sha256": "7cf0e7a14ca129c3a8c3cb1db36696b07da42f15ce16a7a7f4f14af975cc01b7",
-  "notes": "修复归组后阅读进度保存会把分组清掉的问题；移除顶部批量设封面，改到多选里的「设封面」，可选已选书籍、全部、各分组或未分组。长按书名改名保留。"
+  "version": "1.52",
+  "apk_url": "https://aka.doubaocdn.com/s/tO372SAMuU",
+  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.52/TXTReader-v1.52.apk",
+  "sha256": "b963ad3cdb9e5ad27cbb7ae4849c12392118af885f3d7c648be0b2b8c4676169",
+  "notes": "去掉目录页顶部两句操作提示；移除多余的手动书源代理（保留 Telegram/在线找书共用的内置代理）；修复内置代理启动中 Telegram 抢先直连、停止时启动中的代理又自行启动等竞态问题。"
 }
