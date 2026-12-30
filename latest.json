@@ -1,7 +1,7 @@
 {
-  "version": "1.55",
-  "apk_url": "https://aka.doubaocdn.com/s/09WQ4SkiVf",
-  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.55/TXTReader-v1.55.apk",
-  "sha256": "3c7ea5594d48aae44c14d30f9c3ad6d72d26e140b3ee0911640c26cf720a06be",
-  "notes": "电报收藏会话页的「返回列表 + 会话标题」导航栏改为吸顶固定，翻到列表底部也不用再滑回顶部返回。"
+  "version": "1.56",
+  "apk_url": "https://aka.doubaocdn.com/s/dK8TCI1q2U",
+  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.56/TXTReader-v1.56.apk",
+  "sha256": "2f38de9e0c184a0cbeeaa481ccb1a920b6a99ae37bbac707fa37c0d97a86c6cb",
+  "notes": "修复电报历史消息翻页参数，自动连续加载更早消息直到取完（单批最多约1万条），不再漏消息；收藏会话列表自动将「极搜」置顶并显示置顶标记。"
 }
