@@ -1,7 +1,7 @@
 {
-  "version": "1.43",
-  "apk_url": "https://aka.doubaocdn.com/s/a6EmQrWJOT",
-  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.43/TXTReader-v1.43.apk",
-  "sha256": "a10663bed3cd48b2dacac1b6146e99c343638c0c9162ceb3dd2effb8e49f1f25",
-  "notes": "优化电报收藏页面加载：显示连接进度，连接成功后再拉取聊天文件夹；检测到 VPN 自动改走系统 VPN 直连；修复文件夹名称解析。"
+  "version": "1.44",
+  "apk_url": "https://aka.doubaocdn.com/s/cveDPYOUIv",
+  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.44/TXTReader-v1.44.apk",
+  "sha256": "b73d20451e30351276700f2896e7346827aab15ba37311a7dc1e0944693dedb7",
+  "notes": "目录页去掉「全部」，只保留分组筛选；默认选中第一个有书的分组，未分类的书归在「未分组」。"
 }
