@@ -1,7 +1,7 @@
 {
-  "version": "1.39",
-  "apk_url": "https://aka.doubaocdn.com/s/sK6bWTGvZK",
-  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.39/TXTReader-v1.39.apk",
-  "sha256": "ec8e998f7f225473ef36616676bac0c2524433a75fc8d3af2d97d8d01823b7af",
-  "notes": "电报收藏里的视频现在可以在线播放：下载完成后点「▶ 播放」直接全屏播放，支持进度拖动；返回键可关闭播放器。"
+  "version": "1.40",
+  "apk_url": "https://aka.doubaocdn.com/s/ODBWGQrw8Q",
+  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.40/TXTReader-v1.40.apk",
+  "sha256": "17c7f6a57a73abbea7693085d007c592f620efd70856edc7b098e446231f14cc",
+  "notes": "电报收藏视频支持在线播放：点「▶ 在线播放」边下边播，不用等整个文件下载完；支持进度拖动，返回键可关闭。"
 }
