@@ -1,7 +1,7 @@
 {
-  "version": "1.40",
-  "apk_url": "https://aka.doubaocdn.com/s/ODBWGQrw8Q",
-  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.40/TXTReader-v1.40.apk",
-  "sha256": "17c7f6a57a73abbea7693085d007c592f620efd70856edc7b098e446231f14cc",
-  "notes": "电报收藏视频支持在线播放：点「▶ 在线播放」边下边播，不用等整个文件下载完；支持进度拖动，返回键可关闭。"
+  "version": "1.41",
+  "apk_url": "https://aka.doubaocdn.com/s/k7Ddq5Uv2d",
+  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.41/TXTReader-v1.41.apk",
+  "sha256": "297fa4f6897e3fee7f0bfdd28f7a2778380ea60fa3445f7bd88a5cde71bd6249",
+  "notes": "修复电报「正在读取账号的聊天文件夹…」一直不出结果的问题：登录后主动触发同步聊天文件夹并自动重试。"
 }
