@@ -1,7 +1,7 @@
 {
-  "version": "1.38",
-  "apk_url": "https://aka.doubaocdn.com/s/IYuvCVUNVu",
-  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.38/TXTReader-v1.38.apk",
-  "sha256": "3395794ae41fc79f238c40fc21eeaada0cd29da40807a7a66a0bdb02943f8230",
-  "notes": "修复电报登录 API_ID_INVALID：改为预置可用的 Telegram 开发信息（api_id/api_hash），仍可在页面自行修改；已有错误配置会自动重置。"
+  "version": "1.39",
+  "apk_url": "https://aka.doubaocdn.com/s/sK6bWTGvZK",
+  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.39/TXTReader-v1.39.apk",
+  "sha256": "ec8e998f7f225473ef36616676bac0c2524433a75fc8d3af2d97d8d01823b7af",
+  "notes": "电报收藏里的视频现在可以在线播放：下载完成后点「▶ 播放」直接全屏播放，支持进度拖动；返回键可关闭播放器。"
 }
