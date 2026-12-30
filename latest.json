@@ -1,7 +1,7 @@
 {
-  "version": "1.50",
-  "apk_url": "https://aka.doubaocdn.com/s/dO0R6ZprqJ",
-  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.50/TXTReader-v1.50.apk",
-  "sha256": "cd8be9250f68b403476aaa1a66a7e2b56feef9c9f79e9b6b5dbd5f1190d7424d",
-  "notes": "批量设封面可按分组选择范围（全部/各分组/未分组），也支持先在多选里勾选书籍再设封面；书架长按书名可修改软件内显示名称，长按封面仍为删除。"
+  "version": "1.51",
+  "apk_url": "https://aka.doubaocdn.com/s/2kLp2D700K",
+  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.51/TXTReader-v1.51.apk",
+  "sha256": "7cf0e7a14ca129c3a8c3cb1db36696b07da42f15ce16a7a7f4f14af975cc01b7",
+  "notes": "修复归组后阅读进度保存会把分组清掉的问题；移除顶部批量设封面，改到多选里的「设封面」，可选已选书籍、全部、各分组或未分组。长按书名改名保留。"
 }
