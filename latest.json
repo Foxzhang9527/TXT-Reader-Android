@@ -1,7 +1,7 @@
 {
-  "version": "1.44",
-  "apk_url": "https://aka.doubaocdn.com/s/cveDPYOUIv",
-  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.44/TXTReader-v1.44.apk",
-  "sha256": "b73d20451e30351276700f2896e7346827aab15ba37311a7dc1e0944693dedb7",
-  "notes": "目录页去掉「全部」，只保留分组筛选；默认选中第一个有书的分组，未分类的书归在「未分组」。"
+  "version": "1.45",
+  "apk_url": "https://aka.doubaocdn.com/s/78cNiRRjFj",
+  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.45/TXTReader-v1.45.apk",
+  "sha256": "9d5d2a73f46bb63211fd3fa0264b56a308f7cfe50b129362a2342ca18b4f5d4c",
+  "notes": "修复电报收藏文件夹读取超时：兼容 TDLib 文件夹名称的多种结构（避免解析异常），同步期间显示实时状态并延长等待时间至 90 秒。"
 }
