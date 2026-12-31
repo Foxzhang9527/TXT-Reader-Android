@@ -1,7 +1,7 @@
 {
-  "version": "1.75",
-  "apk_url": "https://aka.doubaocdn.com/s/jd2JEeNY3P",
-  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.75/TXTReader-v1.75.apk",
-  "sha256": "4834120ab0324d84d30e1be8204298c051a57e690fff69ab00d398d6da872064",
-  "notes": "有声书扫描诊断页新增文件勾选删除：可删除不需要的音频或未识别文件，正在播放的文件不可删；删除被有声书使用的文件时同步移除对应章节，章节删空则整本移除，删除前二次确认。"
+  "version": "1.76",
+  "apk_url": "https://aka.doubaocdn.com/s/Kcs22FmFIl",
+  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.76/TXTReader-v1.76.apk",
+  "sha256": "03d3a9361df38d0707dabbe4a7bb8d771ddfc4d4a7c1f5380b39b6628639700d",
+  "notes": "修复设置页导航栏跑到顶部的问题：底部导航栏固定回屏幕底部，设置内容滚动时不会再顶上去。"
 }
