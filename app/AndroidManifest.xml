@@ -26,10 +26,11 @@
             android:configChanges="orientation|screenSize|keyboardHidden"
             android:exported="true">
             <intent-filter>
-                <action android:name="android.intent.action.MAIN" />
+                <action android:name="android.intent.action.ACTION_MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
-        <service android:name=".service" android:exported="false" />
+        <service
+            android:name=".service" android:exported="false" />
     </application>
 </manifest>
