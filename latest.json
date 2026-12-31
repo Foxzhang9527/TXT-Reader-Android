@@ -1,7 +1,7 @@
 {
-  "version": "1.79",
-  "apk_url": "https://aka.doubaocdn.com/s/fGMULxh2zq",
-  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.79/TXTReader-v1.79.apk",
-  "sha256": "98523eab9e1fe064e6b6acf8f9564be2a338a6c14f062ab093a2a8ebaf3537b6",
-  "notes": "移除书架底部“导入本地小说”和有声页底部“导入本地音频”两个重复按钮；把“导入本地小说”放到目录页最上方“多选”旁边。"
+  "version": "1.80",
+  "apk_url": "https://aka.doubaocdn.com/s/Akkwjs7H1B",
+  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.80/TXTReader-v1.80.apk",
+  "sha256": "463cbeecf52029d5ff7dc15324776eb7a2a9eeed8b9e29a5c739159c7cb50753",
+  "notes": "移除有声小说列表里的迷你播放条；历史记录拆分为“小说历史”和“有声小说历史”两个分类，切换后分别显示对应记录。"
 }
