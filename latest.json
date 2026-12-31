@@ -1,7 +1,7 @@
 {
-  "version": "1.73",
-  "apk_url": "https://aka.doubaocdn.com/s/wvGFWIqyU7",
-  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.73/TXTReader-v1.73.apk",
-  "sha256": "51f2113ef561f39d95b0f1eb332b5fe38a591c60077e206df3aae65277965120",
-  "notes": "坚果云（连接 1）默认直连优先，Koofr（连接 2）默认优先走内置代理，一方不通自动改走另一条线路；有声小说扫描恢复后直接提示恢复数量。"
+  "version": "1.74",
+  "apk_url": "https://aka.doubaocdn.com/s/FUsofR8tQy",
+  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.74/TXTReader-v1.74.apk",
+  "sha256": "d38ee3f3ae0dc3551d535d5c1cffcca000c6588c1b2ea60b2fa887ccdc8bd3da",
+  "notes": "修复在设置页按手机返回键后页面空白的问题（现在返回会回到进入设置前的页面）；有声书扫描诊断页去掉底部的“返回有声小说”按钮，改用手机返回键关闭。"
 }
