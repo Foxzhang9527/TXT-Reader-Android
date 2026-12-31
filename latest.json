@@ -1,7 +1,7 @@
 {
-  "version": "1.62",
-  "apk_url": "https://aka.doubaocdn.com/s/VqDAFJIUGb",
-  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.62/TXTReader-v1.62.apk",
-  "sha256": "a167807ca797ecf26a0dfeb101460430fece5a83335f810381b93d232c08bf71",
-  "notes": "新增电报页面密码锁：首次进入电报需设置至少 4 位密码，之后每次进入都需输入密码解锁，错误无法查看电报内容；可在设置页清除或重设密码，锁定时返回键回到目录页。"
+  "version": "1.63",
+  "apk_url": "https://aka.doubaocdn.com/s/19m8fzbOqD",
+  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.63/TXTReader-v1.63.apk",
+  "sha256": "5c3c09b3f3eb60c2782f49094fa118df393d95ac8d4e7808bc0cd2b68f04b293",
+  "notes": "修复阅读页底部设置面板残留露出半个「背景」栏的问题，并移除背景设置项；修复在线连载追更遇到书源重新导入/书源 id 变化后丢失原书源路径的问题，追更会自动重新匹配原书源并继续更新。"
 }
