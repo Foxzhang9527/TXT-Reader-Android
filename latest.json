@@ -1,7 +1,7 @@
 {
-  "version": "1.78",
-  "apk_url": "https://aka.doubaocdn.com/s/6bHFyriUbn",
-  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.78/TXTReader-v1.78.apk",
-  "sha256": "2e3cd22fd53b69deb4621cded1a40c710b4e6c1d722d83f068482406dd6cec3e",
-  "notes": "上传到云端改为先选择类型：TXT 小说或音频小说，分开上传不混传；可勾选要上传的具体书目，支持全选/取消全选。"
+  "version": "1.79",
+  "apk_url": "https://aka.doubaocdn.com/s/fGMULxh2zq",
+  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.79/TXTReader-v1.79.apk",
+  "sha256": "98523eab9e1fe064e6b6acf8f9564be2a338a6c14f062ab093a2a8ebaf3537b6",
+  "notes": "移除书架底部“导入本地小说”和有声页底部“导入本地音频”两个重复按钮；把“导入本地小说”放到目录页最上方“多选”旁边。"
 }
