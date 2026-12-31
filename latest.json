@@ -1,7 +1,7 @@
 {
-  "version": "1.74",
-  "apk_url": "https://aka.doubaocdn.com/s/FUsofR8tQy",
-  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.74/TXTReader-v1.74.apk",
-  "sha256": "d38ee3f3ae0dc3551d535d5c1cffcca000c6588c1b2ea60b2fa887ccdc8bd3da",
-  "notes": "修复在设置页按手机返回键后页面空白的问题（现在返回会回到进入设置前的页面）；有声书扫描诊断页去掉底部的“返回有声小说”按钮，改用手机返回键关闭。"
+  "version": "1.75",
+  "apk_url": "https://aka.doubaocdn.com/s/jd2JEeNY3P",
+  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.75/TXTReader-v1.75.apk",
+  "sha256": "4834120ab0324d84d30e1be8204298c051a57e690fff69ab00d398d6da872064",
+  "notes": "有声书扫描诊断页新增文件勾选删除：可删除不需要的音频或未识别文件，正在播放的文件不可删；删除被有声书使用的文件时同步移除对应章节，章节删空则整本移除，删除前二次确认。"
 }
