@@ -1,7 +1,7 @@
 {
-  "version": "1.67",
-  "apk_url": "https://aka.doubaocdn.com/s/UHCZAf3Ota",
-  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.67/TXTReader-v1.67.apk",
-  "sha256": "45d8e445044db06ba94103badf5ee95c828e5f7752265fb8515303c32a6fdbdb",
-  "notes": "修复更新后部分有声小说丢失：有声书列表新增 App 私有目录备份，启动时合并 IndexedDB / 本地存储 / 原生备份并自动扫描剩余音频文件恢复成有声书列表，保留播放进度与原有名称。"
+  "version": "1.68",
+  "apk_url": "https://aka.doubaocdn.com/s/X7pBTn4udX",
+  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.68/TXTReader-v1.68.apk",
+  "sha256": "b4da5023d36790c46d936504f1fa47eb28ceb3f1f9c65a6a7a4852c5c69187a2",
+  "notes": "云端书库新增「云端同步走内置代理」开关，可配合 Koofr 等国外 WebDAV 网盘使用；同时补充代理下的 WebDAV MKCOL/PROPFIND 支持。"
 }
