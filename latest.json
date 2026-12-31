@@ -1,7 +1,7 @@
 {
-  "version": "1.71",
-  "apk_url": "https://aka.doubaocdn.com/s/9Q7URr7bhx",
-  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.71/TXTReader-v1.71.apk",
-  "sha256": "9e506d43c1b40be44b19cf34b440056ae442de45fd33a569e130be8e655faf62",
-  "notes": "云端书库支持两个 WebDAV 连接同时使用：连接 1 坚果云/其他 WebDAV，连接 2 可一键配置 Koofr；两个连接各自保存地址、账号、密码、代理和有声书开关，可分别测试、上传、恢复、双向同步和自动上传。"
+  "version": "1.72",
+  "apk_url": "https://aka.doubaocdn.com/s/isORJNZNfi",
+  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.72/TXTReader-v1.72.apk",
+  "sha256": "75c20abc02d55ee3b4680851bc2f19c808108d81c2c1fe07bb673b8b469fb082",
+  "notes": "云端书库两个连接都改为“直连优先、失败自动回退内置代理”：坚果云等国内 WebDAV 直接连接不经过代理，Koofr 等直连不上时自动切内置代理并记住本次路由；文字书和有声小说同步均适用。"
 }
