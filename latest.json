@@ -1,7 +1,7 @@
 {
-  "version": "1.63",
-  "apk_url": "https://aka.doubaocdn.com/s/19m8fzbOqD",
-  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.63/TXTReader-v1.63.apk",
-  "sha256": "5c3c09b3f3eb60c2782f49094fa118df393d95ac8d4e7808bc0cd2b68f04b293",
-  "notes": "修复阅读页底部设置面板残留露出半个「背景」栏的问题，并移除背景设置项；修复在线连载追更遇到书源重新导入/书源 id 变化后丢失原书源路径的问题，追更会自动重新匹配原书源并继续更新。"
+  "version": "1.64",
+  "apk_url": "https://aka.doubaocdn.com/s/UpFgch2jte",
+  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.64/TXTReader-v1.64.apk",
+  "sha256": "3928a997ffb28f19d1197f40dceb91205723829a9527bb77430f2d60282a39da",
+  "notes": "在线找书下载支持同时下载多本（最多3本并行，可分别取消）；新增全本小说网、笔趣阁365、新笔趣阁3个内置免费书源（共5个，均为UTF-8不乱码）；连载追更路径增加本地备份，更新版本后仍可自动找回原书源并继续追更。"
 }
