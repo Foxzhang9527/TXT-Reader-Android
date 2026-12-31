@@ -1,7 +1,7 @@
 {
-  "version": "1.65",
-  "apk_url": "https://aka.doubaocdn.com/s/FijNJzhDpE",
-  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.65/TXTReader-v1.65.apk",
-  "sha256": "688f50cc77fdd1ed6bb1d09d2b0f451f9677cd65402f2cb83e55ec440ae0e395",
-  "notes": "设置页新增「云端书库」：支持坚果云、Nextcloud、Alist 等 WebDAV，可把本地书架反向备份到云端（上传 library.json 索引 + 每本书 JSON），支持测试连接、上传全部、从云端恢复、双向合并同步，以及导入/下载/追更完成后自动上传；阅读进度、分组、封面、连载追更元数据一并备份。"
+  "version": "1.66",
+  "apk_url": "https://aka.doubaocdn.com/s/n194TF7xVb",
+  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.66/TXTReader-v1.66.apk",
+  "sha256": "2b47f1f030147b3e21262ad6e6f534ddeafd1bee47c8124fab9c7b4b99115e50",
+  "notes": "云端书库新增「坚果云一键配置」：自动填好坚果云 WebDAV 目录地址，可一键打开坚果云网页生成应用密码，无需安装坚果云客户端；保留上传、恢复、双向同步和自动上传。"
 }
