@@ -1,7 +1,7 @@
 {
-  "version": "1.82",
-  "apk_url": "https://aka.doubaocdn.com/s/TUlxVfLR1c",
+  "version": "1.83",
+  "apk_url": "https://aka.doubaocdn.com/s/uayUHto8de",
   "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.82/TXTReader-v1.82.apk",
-  "sha256": "39f8a8fc55d4ca436e14e8dd72e6dd9359b57bac0e3dde572a8041edcd1e50ef",
-  "notes": "全局检查修复：有声小说同步遇到 429/503 或代理失败时自动切换直连/代理重试；清理 Koofr 遗留限速代码。"
+  "sha256": "bcc6b682cb07eafd21f700054d677810e13d9e033dfbb70b374b3cefc23f89a1",
+  "notes": "修复有声小说批量导入分组：仅同名+编号1,2,3归为一本，不同书名各自独立成书"
 }
