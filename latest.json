@@ -1,7 +1,7 @@
 {
-  "version": "1.76",
-  "apk_url": "https://aka.doubaocdn.com/s/Kcs22FmFIl",
-  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.76/TXTReader-v1.76.apk",
-  "sha256": "03d3a9361df38d0707dabbe4a7bb8d771ddfc4d4a7c1f5380b39b6628639700d",
-  "notes": "修复设置页导航栏跑到顶部的问题：底部导航栏固定回屏幕底部，设置内容滚动时不会再顶上去。"
+  "version": "1.77",
+  "apk_url": "https://aka.doubaocdn.com/s/wG33jn9dfp",
+  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.77/TXTReader-v1.77.apk",
+  "sha256": "ff66ad01bcd239488d80192288a0d52192ec9e1ef37aa31e2d4d74fc95b48879",
+  "notes": "修复 Koofr 连接 429：代理线路返回 429/503 时自动改直连重试，Koofr 请求加间隔限速，并提示检查 Koofr 应用密码；若账号已被临时限制，请换手机流量并等待约 1 小时后再试。"
 }
