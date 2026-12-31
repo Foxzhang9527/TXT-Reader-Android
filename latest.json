@@ -1,7 +1,7 @@
 {
-  "version": "1.66",
-  "apk_url": "https://aka.doubaocdn.com/s/n194TF7xVb",
-  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.66/TXTReader-v1.66.apk",
-  "sha256": "2b47f1f030147b3e21262ad6e6f534ddeafd1bee47c8124fab9c7b4b99115e50",
-  "notes": "云端书库新增「坚果云一键配置」：自动填好坚果云 WebDAV 目录地址，可一键打开坚果云网页生成应用密码，无需安装坚果云客户端；保留上传、恢复、双向同步和自动上传。"
+  "version": "1.67",
+  "apk_url": "https://aka.doubaocdn.com/s/UHCZAf3Ota",
+  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.67/TXTReader-v1.67.apk",
+  "sha256": "45d8e445044db06ba94103badf5ee95c828e5f7752265fb8515303c32a6fdbdb",
+  "notes": "修复更新后部分有声小说丢失：有声书列表新增 App 私有目录备份，启动时合并 IndexedDB / 本地存储 / 原生备份并自动扫描剩余音频文件恢复成有声书列表，保留播放进度与原有名称。"
 }
