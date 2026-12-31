@@ -1,7 +1,7 @@
 {
-  "version": "1.70",
-  "apk_url": "https://aka.doubaocdn.com/s/Zagx3JU7WQ",
-  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.70/TXTReader-v1.70.apk",
-  "sha256": "93e44259e32d8aa5eb9933d03ea3bae73a6be27a50eb6a241bc0266e02138c87",
-  "notes": "有声小说新增「扫描诊断」：可查看 App 私有目录中的实际音频文件清单、未识别文件及占用空间，并支持重新扫描恢复；自动扫描扩展名扩充到 m4b、opus、wma、ape、amr 等格式。"
+  "version": "1.71",
+  "apk_url": "https://aka.doubaocdn.com/s/9Q7URr7bhx",
+  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.71/TXTReader-v1.71.apk",
+  "sha256": "9e506d43c1b40be44b19cf34b440056ae442de45fd33a569e130be8e655faf62",
+  "notes": "云端书库支持两个 WebDAV 连接同时使用：连接 1 坚果云/其他 WebDAV，连接 2 可一键配置 Koofr；两个连接各自保存地址、账号、密码、代理和有声书开关，可分别测试、上传、恢复、双向同步和自动上传。"
 }
