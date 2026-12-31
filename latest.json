@@ -1,7 +1,7 @@
 {
-  "version": "1.81",
-  "apk_url": "https://aka.doubaocdn.com/s/BF9xjl5xhR",
-  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.81/TXTReader-v1.81.apk",
-  "sha256": "4919f089cd62a58599a477e353cb587748fc7758217991237101130c99934bd1",
-  "notes": "移除 Koofr 专属配置与入口，连接 2 改为通用 WebDAV（推荐 InfiniCloud）并默认直连、不通自动改用代理；429 提示改为通用说明。"
+  "version": "1.82",
+  "apk_url": "https://aka.doubaocdn.com/s/TUlxVfLR1c",
+  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.82/TXTReader-v1.82.apk",
+  "sha256": "39f8a8fc55d4ca436e14e8dd72e6dd9359b57bac0e3dde572a8041edcd1e50ef",
+  "notes": "全局检查修复：有声小说同步遇到 429/503 或代理失败时自动切换直连/代理重试；清理 Koofr 遗留限速代码。"
 }
