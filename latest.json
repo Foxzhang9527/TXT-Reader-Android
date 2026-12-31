@@ -1,7 +1,7 @@
 {
-  "version": "1.61",
-  "apk_url": "https://aka.doubaocdn.com/s/T2aj5uL4Os",
-  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.61/TXTReader-v1.61.apk",
-  "sha256": "2db109c16911dfa22628c723886d39fdaf410c864ea8b5cdae0c067500b5aa83",
-  "notes": "修复电报视频点击在线播放后因文件尚未写入而卡住不播的问题，增加下载进度与播放失败提示并支持自动重试；「删除记录」按钮现在只在极搜会话显示，其他会话不再显示。"
+  "version": "1.62",
+  "apk_url": "https://aka.doubaocdn.com/s/VqDAFJIUGb",
+  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.62/TXTReader-v1.62.apk",
+  "sha256": "a167807ca797ecf26a0dfeb101460430fece5a83335f810381b93d232c08bf71",
+  "notes": "新增电报页面密码锁：首次进入电报需设置至少 4 位密码，之后每次进入都需输入密码解锁，错误无法查看电报内容；可在设置页清除或重设密码，锁定时返回键回到目录页。"
 }
