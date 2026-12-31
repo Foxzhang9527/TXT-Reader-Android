@@ -1,7 +1,7 @@
 {
-  "version": "1.72",
-  "apk_url": "https://aka.doubaocdn.com/s/isORJNZNfi",
-  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.72/TXTReader-v1.72.apk",
-  "sha256": "75c20abc02d55ee3b4680851bc2f19c808108d81c2c1fe07bb673b8b469fb082",
-  "notes": "云端书库两个连接都改为“直连优先、失败自动回退内置代理”：坚果云等国内 WebDAV 直接连接不经过代理，Koofr 等直连不上时自动切内置代理并记住本次路由；文字书和有声小说同步均适用。"
+  "version": "1.73",
+  "apk_url": "https://aka.doubaocdn.com/s/wvGFWIqyU7",
+  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.73/TXTReader-v1.73.apk",
+  "sha256": "51f2113ef561f39d95b0f1eb332b5fe38a591c60077e206df3aae65277965120",
+  "notes": "坚果云（连接 1）默认直连优先，Koofr（连接 2）默认优先走内置代理，一方不通自动改走另一条线路；有声小说扫描恢复后直接提示恢复数量。"
 }
