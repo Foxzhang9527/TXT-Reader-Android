@@ -1,7 +1,7 @@
 {
-  "version": "1.77",
-  "apk_url": "https://aka.doubaocdn.com/s/wG33jn9dfp",
-  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.77/TXTReader-v1.77.apk",
-  "sha256": "ff66ad01bcd239488d80192288a0d52192ec9e1ef37aa31e2d4d74fc95b48879",
-  "notes": "修复 Koofr 连接 429：代理线路返回 429/503 时自动改直连重试，Koofr 请求加间隔限速，并提示检查 Koofr 应用密码；若账号已被临时限制，请换手机流量并等待约 1 小时后再试。"
+  "version": "1.78",
+  "apk_url": "https://aka.doubaocdn.com/s/6bHFyriUbn",
+  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.78/TXTReader-v1.78.apk",
+  "sha256": "2e3cd22fd53b69deb4621cded1a40c710b4e6c1d722d83f068482406dd6cec3e",
+  "notes": "上传到云端改为先选择类型：TXT 小说或音频小说，分开上传不混传；可勾选要上传的具体书目，支持全选/取消全选。"
 }
