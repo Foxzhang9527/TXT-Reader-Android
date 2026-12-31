@@ -1,7 +1,7 @@
 {
-  "version": "1.80",
-  "apk_url": "https://aka.doubaocdn.com/s/Akkwjs7H1B",
-  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.80/TXTReader-v1.80.apk",
-  "sha256": "463cbeecf52029d5ff7dc15324776eb7a2a9eeed8b9e29a5c739159c7cb50753",
-  "notes": "移除有声小说列表里的迷你播放条；历史记录拆分为“小说历史”和“有声小说历史”两个分类，切换后分别显示对应记录。"
+  "version": "1.81",
+  "apk_url": "https://aka.doubaocdn.com/s/BF9xjl5xhR",
+  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.81/TXTReader-v1.81.apk",
+  "sha256": "4919f089cd62a58599a477e353cb587748fc7758217991237101130c99934bd1",
+  "notes": "移除 Koofr 专属配置与入口，连接 2 改为通用 WebDAV（推荐 InfiniCloud）并默认直连、不通自动改用代理；429 提示改为通用说明。"
 }
