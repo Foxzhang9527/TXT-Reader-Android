@@ -1,7 +1,7 @@
 {
-  "version": "1.83",
-  "apk_url": "https://aka.doubaocdn.com/s/uayUHto8de",
+  "version": "1.84",
+  "apk_url": "https://aka.doubaocdn.com/s/M3nVuTsNjH",
   "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.82/TXTReader-v1.82.apk",
-  "sha256": "bcc6b682cb07eafd21f700054d677810e13d9e033dfbb70b374b3cefc23f89a1",
-  "notes": "修复有声小说批量导入分组：仅同名+编号1,2,3归为一本，不同书名各自独立成书"
+  "sha256": "5de685184e14437c195bc9d9b8a1239ba093a6f5cc5f6708baf193d267e3f41c",
+  "notes": "新增有声小说搜索与同名自动合并；修复选择有声小说后列表上移的问题"
 }
