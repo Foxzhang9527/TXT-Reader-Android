@@ -1,7 +1,7 @@
 {
-  "version": "1.84",
-  "apk_url": "https://aka.doubaocdn.com/s/M3nVuTsNjH",
+  "version": "1.85",
+  "apk_url": "https://aka.doubaocdn.com/s/KwCZ2JErk8",
   "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.82/TXTReader-v1.82.apk",
-  "sha256": "5de685184e14437c195bc9d9b8a1239ba093a6f5cc5f6708baf193d267e3f41c",
-  "notes": "新增有声小说搜索与同名自动合并；修复选择有声小说后列表上移的问题"
+  "sha256": "e0cbc584f0cea9300b85172faf343e4111ff681ebb23722d0302f93113330513",
+  "notes": "公开纯净版：清空预填手机号和默认代理订阅，代理订阅需自行填写；其余功能与 v1.84 相同"
 }
