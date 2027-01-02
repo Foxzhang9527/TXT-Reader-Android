@@ -1,7 +1,7 @@
 {
-  "version": "1.92",
-  "apk_url": "https://aka.doubaocdn.com/s/bQlEuFCVZa",
-  "fallback_url": "https://aka.doubaocdn.com/s/bQlEuFCVZa",
-  "sha256": "fb2f8d1a1b20e85d50d06b4a54bf7c2ec3ae076acc4b178433204b5aca761069",
-  "notes": "v1.92：主页导航固定在窗口底部；根容器与各视图改用四向定位铺满；原生 WebView 包 FrameLayout 并补充宽高诊断，修复底栏停在屏幕中部、下方大片空白"
+  "version": "1.93",
+  "apk_url": "https://aka.doubaocdn.com/s/hYARFy46AY",
+  "fallback_url": "https://aka.doubaocdn.com/s/hYARFy46AY",
+  "sha256": "e81dbf3f7df81438407087351469a33902ee89936815037a616e27d076136d41",
+  "notes": "v1.93：隐藏书架顶部说明文字；页面固定铺满，原生 WebView 强制全屏重排；底部导航直接固定在屏幕底部"
 }
