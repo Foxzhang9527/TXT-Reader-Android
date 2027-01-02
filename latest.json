@@ -1,7 +1,7 @@
 {
-  "version": "1.86",
-  "apk_url": "https://aka.doubaocdn.com/s/dAgzwvMdig",
+  "version": "1.87",
+  "apk_url": "https://aka.doubaocdn.com/s/s53sNOQnjh",
   "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.82/TXTReader-v1.82.apk",
-  "sha256": "36f74039539b31bdc7a967067981b549d1b31375d8e8f904ec1a815fd40f115b",
-  "notes": "v1.86 公开纯净版：公开版与私用版更新通道彻底分开；清空预填手机号和默认代理订阅"
+  "sha256": "b3e7aeed0ec894378b2e57bfa1835eb12811fe78298cbfce19ce250b04def3bf",
+  "notes": "v1.87 公开纯净版：修复软键盘收起后阅读页底部一大片空白（阅读页高度实时跟随真实视口）"
 }
