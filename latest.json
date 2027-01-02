@@ -1,7 +1,7 @@
 {
-  "version": "1.88",
-  "apk_url": "https://aka.doubaocdn.com/s/UtfhaVlOBo",
+  "version": "1.89",
+  "apk_url": "https://aka.doubaocdn.com/s/6BA3wInOam",
   "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.82/TXTReader-v1.82.apk",
-  "sha256": "fa468c86136ec4ddcc7bcdd330e015f350bdd3d1693cacb770cd0f1366ea3016",
-  "notes": "v1.88 公开纯净版：彻底修复阅读页底栏停在屏幕中间、下方大片空白的问题"
+  "sha256": "5840954f8ad204137f53786b6b8cd2f952d5b9a575d3dfb6cf0f2c0f5fde41cf",
+  "notes": "v1.89 公开纯净版：启动时强制加载当前安装包内最新页面，禁用/清理 WebView 旧页面缓存，修复升级后仍运行旧页面导致的底部空白问题"
 }
