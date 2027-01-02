@@ -1,7 +1,7 @@
 {
-  "version": "1.87",
-  "apk_url": "https://aka.doubaocdn.com/s/s53sNOQnjh",
+  "version": "1.88",
+  "apk_url": "https://aka.doubaocdn.com/s/UtfhaVlOBo",
   "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.82/TXTReader-v1.82.apk",
-  "sha256": "b3e7aeed0ec894378b2e57bfa1835eb12811fe78298cbfce19ce250b04def3bf",
-  "notes": "v1.87 公开纯净版：修复软键盘收起后阅读页底部一大片空白（阅读页高度实时跟随真实视口）"
+  "sha256": "fa468c86136ec4ddcc7bcdd330e015f350bdd3d1693cacb770cd0f1366ea3016",
+  "notes": "v1.88 公开纯净版：彻底修复阅读页底栏停在屏幕中间、下方大片空白的问题"
 }
