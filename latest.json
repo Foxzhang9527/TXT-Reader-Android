@@ -1,6 +1,6 @@
 {
   "version": "1.90",
-  "apk_url": "https://aka.doubaocdn.com/s/I7HS82IpJL",
+  "apk_url": "https://aka.doubaocdn.com/s/oyvIcTvuip",
   "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.82/TXTReader-v1.82.apk",
   "sha256": "cbcf8ac243d1f475d65beb6231d15cbd00b0ef0877ac980b17154f9c9362dd03",
   "notes": "v1.90 公开纯净版：根容器按布局视口显式铺满，原生侧强制清理残留输入法焦点，修复底栏停在屏幕中部、下方大片空白"
