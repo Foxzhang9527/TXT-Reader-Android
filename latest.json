@@ -1,7 +1,7 @@
 {
   "version": "1.91",
   "apk_url": "https://aka.doubaocdn.com/s/XRo2AqoXQC",
-  "fallback_url": "https://github.com/Foxzhang9527/TXT-Reader-Android/releases/download/v1.82/TXTReader-v1.82.apk",
+  "fallback_url": "https://aka.doubaocdn.com/s/XRo2AqoXQC",
   "sha256": "1e79dd4e873ba3164c129a47bf16b433ec1d282b796587f8ba6d88d1bc64c6a9",
   "notes": "v1.91：根容器取消内联像素高度回写，原生层强制 WebView 铺满窗口并清理残留视口状态，修复底栏停在屏幕中部、下方大片空白"
 }
